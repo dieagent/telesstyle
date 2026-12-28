@@ -1,0 +1,483 @@
+{
+  "engine": "kokoro-onnx",
+  "voice": "am_michael",
+  "speed": 1.37,
+  "sample_rate": 24000,
+  "duration": 28.183,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Most trading channels burn Telegram ad budget for weak returns.",
+      "start": 0.12,
+      "end": 2.948,
+      "dur": 2.828
+    },
+    {
+      "index": 1,
+      "text": "TELES ADS added 7,800 subscribers in twelve days.",
+      "start": 3.028,
+      "end": 6.578,
+      "dur": 3.55
+    },
+    {
+      "index": 2,
+      "text": "Trading Signals began at 132.7 thousand.",
+      "start": 6.738,
+      "end": 9.398,
+      "dur": 2.66
+    },
+    {
+      "index": 3,
+      "text": "The challenge: scale it without cost per join exploding.",
+      "start": 9.458,
+      "end": 11.841,
+      "dur": 2.384
+    },
+    {
+      "index": 4,
+      "text": "The playbook: three Elite packages, mixed ad formats,",
+      "start": 12.001,
+      "end": 14.383,
+      "dur": 2.382
+    },
+    {
+      "index": 5,
+      "text": "multiple landing pages, multi-account campaigns,",
+      "start": 14.423,
+      "end": 16.786,
+      "dur": 2.363
+    },
+    {
+      "index": 6,
+      "text": "and daily reports that cut losers and scale winners.",
+      "start": 16.826,
+      "end": 18.885,
+      "dur": 2.059
+    },
+    {
+      "index": 7,
+      "text": "Twelve days later: 140.5 thousand, plus 7,800 members.",
+      "start": 19.045,
+      "end": 23.159,
+      "dur": 4.114
+    },
+    {
+      "index": 8,
+      "text": "About seventy-two cents a member.",
+      "start": 23.319,
+      "end": 24.521,
+      "dur": 1.202
+    },
+    {
+      "index": 9,
+      "text": "Not luck. Systemized testing.",
+      "start": 24.601,
+      "end": 25.931,
+      "dur": 1.33
+    },
+    {
+      "index": 10,
+      "text": "Teles Ads. Visit teles ads dot com.",
+      "start": 26.071,
+      "end": 28.033,
+      "dur": 1.962
+    }
+  ],
+  "words": [
+    {
+      "word": "Most",
+      "start": 0.12,
+      "end": 0.333
+    },
+    {
+      "word": "trading",
+      "start": 0.333,
+      "end": 0.707
+    },
+    {
+      "word": "channels",
+      "start": 0.707,
+      "end": 1.134
+    },
+    {
+      "word": "burn",
+      "start": 1.134,
+      "end": 1.347
+    },
+    {
+      "word": "Telegram",
+      "start": 1.347,
+      "end": 1.774
+    },
+    {
+      "word": "ad",
+      "start": 1.774,
+      "end": 1.881
+    },
+    {
+      "word": "budget",
+      "start": 1.881,
+      "end": 2.201
+    },
+    {
+      "word": "for",
+      "start": 2.201,
+      "end": 2.361
+    },
+    {
+      "word": "weak",
+      "start": 2.361,
+      "end": 2.574
+    },
+    {
+      "word": "returns.",
+      "start": 2.574,
+      "end": 2.948
+    },
+    {
+      "word": "TELES",
+      "start": 3.028,
+      "end": 3.472
+    },
+    {
+      "word": "ADS",
+      "start": 3.472,
+      "end": 3.738
+    },
+    {
+      "word": "added",
+      "start": 3.738,
+      "end": 4.182
+    },
+    {
+      "word": "7,800",
+      "start": 4.182,
+      "end": 4.537
+    },
+    {
+      "word": "subscribers",
+      "start": 4.537,
+      "end": 5.513
+    },
+    {
+      "word": "in",
+      "start": 5.513,
+      "end": 5.691
+    },
+    {
+      "word": "twelve",
+      "start": 5.691,
+      "end": 6.223
+    },
+    {
+      "word": "days.",
+      "start": 6.223,
+      "end": 6.578
+    },
+    {
+      "word": "Trading",
+      "start": 6.738,
+      "end": 7.302
+    },
+    {
+      "word": "Signals",
+      "start": 7.302,
+      "end": 7.867
+    },
+    {
+      "word": "began",
+      "start": 7.867,
+      "end": 8.27
+    },
+    {
+      "word": "at",
+      "start": 8.27,
+      "end": 8.431
+    },
+    {
+      "word": "132.7",
+      "start": 8.431,
+      "end": 8.753
+    },
+    {
+      "word": "thousand.",
+      "start": 8.753,
+      "end": 9.398
+    },
+    {
+      "word": "The",
+      "start": 9.458,
+      "end": 9.613
+    },
+    {
+      "word": "challenge:",
+      "start": 9.613,
+      "end": 10.08
+    },
+    {
+      "word": "scale",
+      "start": 10.08,
+      "end": 10.339
+    },
+    {
+      "word": "it",
+      "start": 10.339,
+      "end": 10.442
+    },
+    {
+      "word": "without",
+      "start": 10.442,
+      "end": 10.805
+    },
+    {
+      "word": "cost",
+      "start": 10.805,
+      "end": 11.012
+    },
+    {
+      "word": "per",
+      "start": 11.012,
+      "end": 11.168
+    },
+    {
+      "word": "join",
+      "start": 11.168,
+      "end": 11.375
+    },
+    {
+      "word": "exploding.",
+      "start": 11.375,
+      "end": 11.841
+    },
+    {
+      "word": "The",
+      "start": 12.001,
+      "end": 12.168
+    },
+    {
+      "word": "playbook:",
+      "start": 12.168,
+      "end": 12.611
+    },
+    {
+      "word": "three",
+      "start": 12.611,
+      "end": 12.888
+    },
+    {
+      "word": "Elite",
+      "start": 12.888,
+      "end": 13.165
+    },
+    {
+      "word": "packages,",
+      "start": 13.165,
+      "end": 13.608
+    },
+    {
+      "word": "mixed",
+      "start": 13.608,
+      "end": 13.885
+    },
+    {
+      "word": "ad",
+      "start": 13.885,
+      "end": 13.995
+    },
+    {
+      "word": "formats,",
+      "start": 13.995,
+      "end": 14.383
+    },
+    {
+      "word": "multiple",
+      "start": 14.423,
+      "end": 14.884
+    },
+    {
+      "word": "landing",
+      "start": 14.884,
+      "end": 15.288
+    },
+    {
+      "word": "pages,",
+      "start": 15.288,
+      "end": 15.576
+    },
+    {
+      "word": "multi-account",
+      "start": 15.576,
+      "end": 16.267
+    },
+    {
+      "word": "campaigns,",
+      "start": 16.267,
+      "end": 16.786
+    },
+    {
+      "word": "and",
+      "start": 16.826,
+      "end": 16.97
+    },
+    {
+      "word": "daily",
+      "start": 16.97,
+      "end": 17.209
+    },
+    {
+      "word": "reports",
+      "start": 17.209,
+      "end": 17.544
+    },
+    {
+      "word": "that",
+      "start": 17.544,
+      "end": 17.736
+    },
+    {
+      "word": "cut",
+      "start": 17.736,
+      "end": 17.879
+    },
+    {
+      "word": "losers",
+      "start": 17.879,
+      "end": 18.167
+    },
+    {
+      "word": "and",
+      "start": 18.167,
+      "end": 18.31
+    },
+    {
+      "word": "scale",
+      "start": 18.31,
+      "end": 18.55
+    },
+    {
+      "word": "winners.",
+      "start": 18.55,
+      "end": 18.885
+    },
+    {
+      "word": "Twelve",
+      "start": 19.045,
+      "end": 19.633
+    },
+    {
+      "word": "days",
+      "start": 19.633,
+      "end": 20.025
+    },
+    {
+      "word": "later:",
+      "start": 20.025,
+      "end": 20.514
+    },
+    {
+      "word": "140.5",
+      "start": 20.514,
+      "end": 20.906
+    },
+    {
+      "word": "thousand,",
+      "start": 20.906,
+      "end": 21.69
+    },
+    {
+      "word": "plus",
+      "start": 21.69,
+      "end": 22.082
+    },
+    {
+      "word": "7,800",
+      "start": 22.082,
+      "end": 22.474
+    },
+    {
+      "word": "members.",
+      "start": 22.474,
+      "end": 23.159
+    },
+    {
+      "word": "About",
+      "start": 23.319,
+      "end": 23.534
+    },
+    {
+      "word": "seventy-two",
+      "start": 23.534,
+      "end": 23.963
+    },
+    {
+      "word": "cents",
+      "start": 23.963,
+      "end": 24.178
+    },
+    {
+      "word": "a",
+      "start": 24.178,
+      "end": 24.264
+    },
+    {
+      "word": "member.",
+      "start": 24.264,
+      "end": 24.521
+    },
+    {
+      "word": "Not",
+      "start": 24.601,
+      "end": 24.768
+    },
+    {
+      "word": "luck.",
+      "start": 24.768,
+      "end": 24.989
+    },
+    {
+      "word": "Systemized",
+      "start": 24.989,
+      "end": 25.543
+    },
+    {
+      "word": "testing.",
+      "start": 25.543,
+      "end": 25.931
+    },
+    {
+      "word": "Teles",
+      "start": 26.071,
+      "end": 26.435
+    },
+    {
+      "word": "Ads.",
+      "start": 26.435,
+      "end": 26.653
+    },
+    {
+      "word": "Visit",
+      "start": 26.653,
+      "end": 27.016
+    },
+    {
+      "word": "teles",
+      "start": 27.016,
+      "end": 27.379
+    },
+    {
+      "word": "ads",
+      "start": 27.379,
+      "end": 27.597
+    },
+    {
+      "word": "dot",
+      "start": 27.597,
+      "end": 27.815
+    },
+    {
+      "word": "com.",
+      "start": 27.815,
+      "end": 28.033
+    }
+  ]
+}

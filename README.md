@@ -2,7 +2,7 @@
 
 **Pure-code vertical motion-graphics & free realistic voiceover system for [TELES ADS](https://telesads.com) (`@TelesAdsx`).**
 
-Clone this repository and hand it directly to any coding agent (Claude Code, Cursor, Codex, Grok Bot) to generate **10–15 second 1080×1920 (30fps) high-retention agency videos** using **100% code**, **100% free local realistic voice (Kokoro-82M ONNX / Edge-TTS)**, and **48 kHz procedural SFX** — zero paid AI video or voice APIs required.
+Clone this repository and hand it directly to any coding agent (Claude Code, Cursor, Codex, Grok Bot) to generate **~30-second six-act client case studies (the default for case studies) and 10–15 second 1080×1920 (30fps) high-retention agency promos** using **100% code**, **100% free local realistic voice (Kokoro-82M ONNX / Edge-TTS)**, and **48 kHz procedural SFX** — zero paid AI video or voice APIs required.
 
 ---
 
@@ -32,12 +32,31 @@ telesstyle/
 ├── scripts/
 │   └── postiz_publish.mjs             # Upload & schedule MP4s via Postiz Public API
 └── examples/
+    ├── trading-signals-30s/           # FLAGSHIP 30.6s six-act case study with real screenshots & dynamic backgrounds
+    │   ├── README.md                  # Six acts, source screenshots, backgrounds & rebuild steps
+    │   ├── film.js / script.json      # Pure-code Director animation & narration
+    │   ├── build.sh                   # One-command voice + render + mix pipeline
+    │   └── out/trading-signals-30s.mp4 # Approved rendered video
     └── teles-ads-15s/                 # Working 15-second 1080×1920 TELES ADS promo video
         ├── DIRECTION.md               # 4-track direction sheet
         ├── script.json                # Narration script
         ├── film.js                    # Pure-code Director animation (5 acts, 450 frames)
         ├── build.sh                   # One-command voice + render + mix pipeline
         └── out/teles-ads-15s.mp4      # Rendered 15s sample video
+```
+
+---
+
+## Flagship 30-Second Case Study
+
+**[`examples/trading-signals-30s/`](examples/trading-signals-30s/README.md)** — [watch the 30.6-second video](examples/trading-signals-30s/out/trading-signals-30s.mp4). Based on the real [Trading Signals case study](https://telesads.com/work-trading-signals/) (**+7,800 subscribers in 12 days**, **~$0.72 per member**), with the original Before and After screenshots from telesads.com.
+
+This is the **default format for client case-study videos**: a ~30-second (29–32s) six-act mini-lecture — Hook / Problem → Starting Point & Scaling Challenge → Playbook / Strategy Breakdown → Proof / After Reveal → Math / Unit-Economics Climax → Official TELES ADS Agency Logo Outro. It teaches why and how the campaign worked.
+
+**Backgrounds must change purposefully between acts and key beats** in every video: dark neon-waves opener → light editorial grid/gradient → subtle pastel/grid shifts → dark obsidian climax → clean studio grey-white outro, using `assets/custom/backgrounds/` and Canvas gradients and wipes. Never use one static flat background throughout. See [`STYLE_BIBLE.md`](STYLE_BIBLE.md) Sections 10–11.
+
+```bash
+bash examples/trading-signals-30s/build.sh
 ```
 
 ---
@@ -63,7 +82,7 @@ Output: `examples/teles-ads-15s/out/teles-ads-15s.mp4` (1080×1920, 30fps, H.264
 
 ---
 
-## Reverse-Engineered TELES Style in 15 Seconds
+## Reverse-Engineered TELES Style in 15 Seconds (Short Promo Format)
 1. **0.0–2.5s — Editorial Grid Hook**: Architectural off-white grid (`#F7F7F5`), navy pill `STOP GUESSING`, bold sans + serif italic headline slam (`Telegram Ads That Actually Scale`).
 2. **2.5–6.0s — Data Proof**: Vertical whip-pan down with motion blur -> glowing ticking counter (`0 -> 950M+`) + animated bar chart + self-drawing upward trend arrow + dashed badges (`Targeted`, `Trackable`, `Instant`).
 3. **6.0–10.5s — SaaS Bento UI**: Interactive Telegram Ad Campaign card + animated cursor click -> green `LIVE` sparkle badge -> stacked KPI cards with slot-machine rolling metrics (`3.8x ROAS`, `$0.02 CPC`).
@@ -81,4 +100,4 @@ All visual references and reusable media live in [`assets/`](assets/README.md):
 
 **Agents: check [`assets/manifest.json`](assets/manifest.json) and `assets/custom/` first, and reuse a matching real asset before drawing procedural primitives.** See [`assets/README.md`](assets/README.md) for blend-mode tips (`screen`/`lighten` for black backgrounds, `multiply` for white backgrounds).
 
-> **MANDATORY LOGO RULE:** Every TELES ADS video MUST display the official agency logo (`assets/custom/brand/telesads-official-logo.png`) on the final end-card / outro beat. Never invent, draw, or substitute a random or placeholder logo.
+> **MANDATORY LOGO RULE:** Every TELES ADS video MUST display the official agency logo (`assets/custom/brand/telesads-official-logo.png`) on the final end-card / outro beat. Never invent, draw, or substitute a random or placeholder logo. For a ready-to-use transparent cutout, use `assets/custom/brand/telesads-logo-transparent.png` with a soft grounded drop shadow and no white box.

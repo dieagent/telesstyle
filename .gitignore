@@ -16,3 +16,7 @@ voice/models/
 check/
 *.tmp
 .DS_Store
+# Regenerated artifacts for the 30s case-study example
+/examples/trading-signals-30s/film.html
+/examples/trading-signals-30s/audio/vo.wav
+/examples/trading-signals-30s/out/video_sfx.mp4

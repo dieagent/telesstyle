@@ -14,7 +14,7 @@ assets/
 └── custom/
     ├── backgrounds/          # Gradients, grain, grids, neon plates, animated GIF
     ├── 3d-packs/             # 3D icon sheets and 3D props
-    ├── brand/                # telesads-official-logo.png (official logo)
+    ├── brand/                # telesads-official-logo.png + telesads-logo-transparent.png (official logo)
     ├── stickers-and-cutouts/ # Paper/collage, pixel art, halftone cutouts, stickers
     └── icons-and-ui/         # Icons, cursors, stick figures, UI elements
 ```
@@ -36,6 +36,7 @@ Custom assets: **67 unique** (from 75 uploads; 8 exact duplicates removed).
 - File: `assets/custom/brand/telesads-official-logo.png` (1024×1024 PNG) — glossy black rounded-square 3D tile reading **TELESADS / ADVISORY / EXPLICIT CONTENT** on a light grey studio background.
 - In `manifest.json` it is flagged `"official_logo": true` and `"required_outro_asset": true`.
 - It must appear on the final end-card / outro of every TELES ADS video. The light grey backdrop can be dropped with `multiply` on light end-cards, or crop/mask to the tile; on dark end-cards, present the tile as a card or key out the grey backdrop.
+- Ready-to-use cutout: `assets/custom/brand/telesads-logo-transparent.png` (548×543 PNG with real alpha). Draw it directly and add a soft grounded drop shadow; do not place it inside a white box.
 - Never invent, draw, or substitute a random or placeholder logo.
 
 ## Backgrounds (`custom/backgrounds/`)
@@ -83,6 +84,7 @@ Custom assets: **67 unique** (from 75 uploads; 8 exact duplicates removed).
 | File | Size | Background | Description |
 |---|---|---|---|
 | `telesads-official-logo.png` | 1024×1024 | light | OFFICIAL TELES ADS AGENCY LOGO: glossy black rounded-square 3D tile with white condensed text "TELESADS / ADVISORY / EXPLICIT CONTENT" on a light grey studio background. Mandatory on every video outro/end-card. |
+| `telesads-logo-transparent.png` | 548×543 | transparent | Derived transparent cutout of the official logo, ready for outros. |
 
 ## Stickers & Cutouts (`custom/stickers-and-cutouts/`)
 

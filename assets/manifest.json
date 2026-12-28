@@ -21,13 +21,15 @@
       "brand": 1,
       "stickers-and-cutouts": 22,
       "icons-and-ui": 14
-    }
+    },
+    "derived_assets": 1
   },
   "blend_modes": {
     "dark": "Use globalCompositeOperation = \"screen\" or \"lighten\" to drop the black background.",
     "light": "Use globalCompositeOperation = \"multiply\" or \"darken\" to drop the white background, or luminance-key to alpha.",
     "checkerboard": "Checkerboard is baked into the JPEG (not real transparency). Remove it with a mask/chroma approach or crop before compositing.",
-    "gradient": "Full-bleed background plates; draw cover-scaled behind content."
+    "gradient": "Full-bleed background plates; draw cover-scaled behind content.",
+    "transparent": "Real alpha transparency; draw directly with source-over."
   },
   "assets": [
     {
@@ -704,6 +706,32 @@
       ],
       "sha256": "3ea656d618f6c6508d31bf6cfd0b158c02bb6dd1cc2f367a5c112315cd71fcff",
       "source_upload": "2e9bf7a8.png",
+      "official_logo": true,
+      "required_outro_asset": true
+    },
+    {
+      "path": "assets/custom/brand/telesads-logo-transparent.png",
+      "category": "brand",
+      "filename": "telesads-logo-transparent.png",
+      "width": 548,
+      "height": 543,
+      "format": "png",
+      "size_kb": 236.8,
+      "background": "transparent",
+      "description": "Ready-to-use transparent cutout of the official TELES ADS agency logo (telesads-official-logo.png). Preferred for outros: draw directly with a soft grounded drop shadow; no white box.",
+      "tags": [
+        "logo",
+        "brand",
+        "official",
+        "telesads",
+        "advisory",
+        "outro",
+        "end card",
+        "transparent",
+        "cutout"
+      ],
+      "sha256": "d9033a6b7256fa207fa2cc5e90e8b0c19714bd7a6b86c2054c079af6084a464b",
+      "derived_from": "assets/custom/brand/telesads-official-logo.png",
       "official_logo": true,
       "required_outro_asset": true
     },
@@ -1508,5 +1536,6 @@
       "description": "SaaS/Fintech bento UI & rolling counters",
       "analysis": "analysis/scene-by-scene-prompts.md"
     }
-  ]
+  ],
+  "official_logo_transparent": "assets/custom/brand/telesads-logo-transparent.png"
 }

@@ -10,7 +10,7 @@ Reverse-engineered from 5 benchmark vertical (9:16) motion-graphics reels. Every
 
 ## 1. Visual Identity & The 4 Core Sub-Styles
 
-The TELES ADS visual language blends four distinct yet cohesive sub-styles across a 10–15 second vertical retention arc:
+The TELES ADS visual language blends four distinct yet cohesive sub-styles across a vertical retention arc. Timings in this section describe the short 15-second promo; client case studies default to the 30-second format in Section 10:
 
 | Sub-Style | Primary Canvas | Signature Elements | Role in a 15s Reel |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Never use linear motion (except real mechanical ticks/clocks). Every move obeys 
 
 ---
 
-## 6. 15-Second Vertical Retention Pacing Formula
+## 6. 15-Second Vertical Retention Pacing Formula (Short Promos Only)
 
 | Segment | Time | Frames (@30fps) | Visual Goal | Audio / VO Goal |
 |---|---|---|---|---|
@@ -144,5 +144,37 @@ Never use linear motion (except real mechanical ticks/clocks). Every move obeys 
 
 - Consult `assets/manifest.json` and browse `assets/custom/` (`backgrounds/`, `3d-packs/`, `brand/`, `stickers-and-cutouts/`, `icons-and-ui/`) **before** drawing procedural primitives; prefer the supplied real assets for backgrounds, props, stickers, and UI.
 - Composite by the manifest `background` field: `screen`/`lighten` for black-background assets, `multiply`/`darken` or luminance keying for white-background assets (see `assets/README.md`).
-- **Brand Outro (13.0–15.0s):** the end-card must show the official agency logo `assets/custom/brand/telesads-official-logo.png` (glossy black rounded-square 3D tile, "TELESADS / ADVISORY / EXPLICIT CONTENT"), optionally with `telesads.com` and `@TelesAdsx`. Never invent, draw, or substitute a random or placeholder logo.
+- **Brand Outro (final 2–4 seconds):** the end-card must show the official agency logo `assets/custom/brand/telesads-official-logo.png` (glossy black rounded-square 3D tile, "TELESADS / ADVISORY / EXPLICIT CONTENT"), optionally with `telesads.com` and `@TelesAdsx`. Prefer the ready-made transparent cutout `assets/custom/brand/telesads-logo-transparent.png`, drawn with a soft grounded drop shadow and no white box. Never invent, draw, or substitute a random or placeholder logo.
 
+---
+
+## 10. Default 30-Second Client Case Study — 6-Act Storytelling Breakdown ("Mini-Lecture")
+
+**Every client case-study video defaults to ~30 seconds (29–32s)**, unless the user explicitly requests another length. Write a connected story that teaches *why* and *how* the campaign worked, rather than just flashing stats. The 15-second formula in Section 6 remains available for short agency promos.
+
+Flagship reference: [`examples/trading-signals-30s/`](examples/trading-signals-30s/README.md) (30.6s, user-approved).
+
+| Act | Time | Story & Visuals | Background |
+|---|---|---|---|
+| **1. Hook / Problem** | `0.0–6.6s` | Open on the client's common problem, then wipe to a teaser of the verified result. | Dark contrast opener (obsidian + neon waves) → crisp wipe to a light editorial grid/gradient. |
+| **2. Starting Point & Scaling Challenge** | `6.6–12.0s` | Show the real **Before** proof screenshot (framed in a phone mockup with a zoomed callout) and explain why scaling was hard. | Light editorial grid with a subtle accent wash. |
+| **3. The Playbook / Strategy Breakdown** | `12.0–19.0s` | Four-pillar mini-lecture: numbered animated flow cards reveal the real tactics in sequence, with illustrated ad/UI previews. Explain why each step mattered. | Subtle shift to a different pastel or cool editorial grid. |
+| **4. The Proof / After Reveal** | `19.0–23.2s` | Reveal the real **After** screenshot, then a Before vs. After comparison and an animated growth curve. | Another distinct pastel/grid treatment, such as a soft green growth glow. |
+| **5. The Math / Unit-Economics Climax** | `23.2–26.2s` | Dark bento breakdown of unit economics (e.g. spend ÷ new members = cost per member), ending with one memorable takeaway. | High-contrast dark obsidian climax. |
+| **6. Official TELES ADS Agency Logo Outro** | `26.2–30.6s` | Mandatory transparent cutout of the official logo, `assets/custom/brand/telesads-logo-transparent.png` (derived from `telesads-official-logo.png`), with a soft grounded drop shadow and **zero white box**, plus a CTA pill and handles. | Clean studio grey-white outro. |
+
+- Use only verified campaign facts and **real Before/After screenshots** from the client's case study (e.g. `telesads.com`). Never fabricate or alter proof screenshots; clearly treat drawn ad/UI previews as illustrations.
+- Connect the acts causally: problem → starting point and challenge → strategy → proof → economics and lesson → call to action.
+- Generate the voiceover first and align act changes to `audio/timing.json`. Prefer a shorter, natural script over overly fast narration; leave roughly 3–4 seconds for the outro to land.
+
+---
+
+## 11. Mandatory Dynamic Background Changing Across Acts & Beats
+
+**Every video MUST change backgrounds purposefully between acts and key beats. Never leave one static flat background across the whole video.** The user specifically approved and likes the background changes in `examples/trading-signals-30s/`.
+
+- Default progression: **dark neon-waves opener → crisp wipe to light editorial grid/gradient → subtle pastel/grid shifts for strategy & proof → high-contrast dark obsidian climax → clean studio grey-white outro**.
+- Use the curated backgrounds in `assets/custom/backgrounds/` (indexed in `assets/manifest.json`) together with clean Canvas linear/radial gradients, tints, and wipes.
+- Tie each change to the story and the voiceover: a strong dark/light contrast marks a major turn; subtler shifts between light acts keep strategy and proof readable.
+- Use crisp wipes, whip-pans, or decisive cuts, paired with procedural transition SFX. Avoid random, distracting, or flickering changes.
+- Keep text, real screenshots, and the official logo legible against every background. Plan the background for each act in the direction sheet and verify the changes in the final contact sheet.
