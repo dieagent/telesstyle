@@ -58,3 +58,16 @@ ffmpeg -y \
   -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 -movflags +faststart \
   examples/my-reel/out/final-15s.mp4
 ```
+
+
+---
+
+## Mandatory Quality Gate: Studio-Grade 3D & UI Asset Standard (No Flat Primitives)
+
+Before delivering any rendered reel, enforce every item below (reference implementation: `examples/teles-ads-15s/film.js`):
+
+1. **No Flat Primitives**: Never use flat 2D circles, flat rainbow bars, or generic icons as hero visuals. Every Act must feature real **Three.js r170 PBR 3D** (`WebGLRenderer({ alpha: true })` + `PMREMGenerator` studio softbox environment + `PCFSoftShadowMap` grounded shadows on `ShadowMaterial` + `MeshPhysicalMaterial` obsidian-chrome/brushed-metal/frosted-glass).
+2. **Real Rolling Odometer Reels**: All hero metrics (`950M+`, `3.8x`, `$0.02`) must use vertically clipped slot-machine rolling digit reels with velocity blur on spin.
+3. **Apple/Wise-Grade Fintech UI**: SaaS cards must use multi-layer shadows (ambient + contact), hairline borders, inner top sheen, physical cursor press + state transition + radial sparkle burst, and glowing gradient-fill area sparklines.
+4. **Depth-of-Field & Studio Lighting**: Architectural scenes must include warm radial studio vignette, fine dashed drafting grids, sweeping ribbon arcs, and soft-blurred (`blur(6.5px)`) foreground corner botanical silhouettes for parallax depth.
+5. **Visual Self-Critique Before Delivery**: Always extract a 6-to-8 frame contact sheet (`ffmpeg`) across all Acts and inspect every frame visually to verify 3D framing, margins, shadow placement, typography kerning, and zero element overlap before finalizing.

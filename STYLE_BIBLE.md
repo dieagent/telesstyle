@@ -101,3 +101,35 @@ Never use linear motion (except real mechanical ticks/clocks). Every move obeys 
    - Voiceover: foreground, clear, high-pass at `80 Hz`, gentle compression, `-14 LUFS` target.
    - Procedural SFX + subtle bed: ducked `-9 to -12 dB` under voice so every word is effortlessly intelligible on phone speakers.
    - Output codec: H.264 (`libx264`, `yuv420p`, `crf 18`), AAC stereo `48 kHz` `192 kbps`, `-movflags +faststart`.
+
+
+---
+
+## 8. Studio-Grade 3D & UI Asset Standard (No Flat Primitives)
+
+**NEVER ship flat 2D Canvas circles, flat rainbow rectangles, or untextured vector icons as hero assets.** Every TELES ADS reel must match agency-grade studio motion design by combining **real Three.js r170 PBR WebGL 3D** with **Apple/Wise-grade layered UI** and **real optical post-effects**:
+
+### 1. Real Three.js PBR 3D Composited with Alpha Transparency
+- In a `stage: '2d'` Director film, instantiate a dedicated offscreen `THREE.WebGLRenderer({ alpha: true, antialias: true, preserveDrawingBuffer: true })` at `1080×1920` inside `setup(D)`, enable `ACESFilmicToneMapping` and `PCFSoftShadowMap` (`2048×2048`), and composite `g.drawImage(webglRenderer.domElement, 0, 0, 1080, 1920)` directly onto the architectural 2D canvas.
+- **Procedural Studio Softbox Environment (`PMREMGenerator`)**: Bake an overhead main softbox, warm left key panel, cool right rim strip, thin top-front specular highlight bar, and subtle floor bounce into `scene.environment`. This gives obsidian-chrome, brushed aluminum, and sapphire glass objects razor-sharp, high-contrast studio reflections.
+- **Physical Materials (`MeshPhysicalMaterial`)**: Use `metalness: 0.85–0.96`, `roughness: 0.08–0.16`, `clearcoat: 1.0` for obsidian-chrome & brushed metal, and `transmission: 0.62`, `ior: 1.48`, `thickness: 0.85` for frosted sapphire glass tiles.
+- **Real Grounded Shadows**: Place an invisible `THREE.ShadowMaterial({ opacity: 0.22–0.24 })` floor plane beneath 3D hero sculptures (flying jets, beveled 3D monolith bar charts, floating spheres) so every 3D object casts a real soft directional shadow onto the architectural drafting grid.
+- **One Hero 3D Sculpture Per Act**:
+  - Hook: Sculpted obsidian-chrome & brushed-metal 3D emblem/jet + orbital chrome ring + glossy chrome & sapphire orbs.
+  - Data Proof: Extruded beveled 3D monolith bars (`ExtrudeGeometry` with `bevelSegments: 5`) in progressive luxury finishes (obsidian → slate → cobalt → sapphire → amber-orange) + 3D `TubeGeometry` trend curve + gleaming chrome sphere.
+  - SaaS UI: Subtle 3D frosted-glass accent tiles floating in background depth behind the UI cards.
+  - Dark Climax: 3D perspective glowing obsidian grid + tilted 3D metallic-obsidian cards with gold EMV chips & crimson rim lighting + 3D metallic 4-point sparkles.
+  - Outro: Sculpted 3D brushed-chrome & obsidian-glass brand emblem rotating heroically under sapphire rim lights.
+
+### 2. Apple / Wise-Grade Fintech Bento UI
+- **Multi-Layer Elevation Shadows**: Combine a wide soft ambient shadow (`rgba(15,23,42,0.085)`, blur `52px`, offsetY `24px`) with a tight contact shadow (`rgba(15,23,42,0.05)`, blur `10px`, offsetY `3px`), a `1.5px` hairline border (`rgba(15,23,42,0.08)`), and a subtle top inner glass specular sheen.
+- **Interactive Micro-Physics**: Smooth macOS cursor easing onto a primary CTA pill -> physical button press (`scale 0.955`) -> emerald `✓ Campaign Live` state swap + `● LIVE` status pill + 12-ray radial sparkle burst.
+- **Balanced Stacked KPI Cards**: Pair left-aligned rolling odometer KPIs (`3.8x`, `$0.02`) and tinted delta pills with right-aligned anti-aliased glowing gradient-fill area sparklines + glowing endpoint dots.
+
+### 3. True Masked Vertical Rolling Odometer Digit Reels
+- Never simply increment a static text string (`Math.round(n)`). Clip each KPI counter inside a tight vertical window and roll individual digit columns vertically with staggered revolutions and subtle velocity blur while spinning fast, snapping sharply onto the final value (`950M+`, `3.8x`, `$0.02`).
+
+### 4. Editorial Typography, Velocity Motion Blur & Depth-of-Field Framing
+- **Typography**: Pair heavy tight-tracked sans (`Inter` 900 with metallic obsidian vertical gradient fills) against refined editorial serif italics (`Playfair Display` italic). Maintain generous negative space and verify zero overlap with 3D assets.
+- **Studio Lighting & Foreground DoF**: Light architectural canvases use a warm radial studio spotlight (`#FFFFFF → #F2F2EC → #D5D6CE`), fine dashed drafting lines, sweeping translucent ribbon arcs, and large soft-blurred (`ctx.filter = 'blur(6.5px)'`) dark botanical silhouettes in opposite corners for real foreground parallax depth.
+- **Velocity-Driven Whip-Pan Motion Blur**: Render directional vertical optical streaks and translucent velocity wash proportional to `panVel` during whip-pans, alongside Director's `--blur 4` multi-sample shutter averaging.
