@@ -1,0 +1,7 @@
+# Primary local CPU realistic TTS (Kokoro-82M ONNX, Apache 2.0)
+kokoro-onnx>=0.4.0
+soundfile>=0.12.1
+numpy>=1.26.0
+
+# Zero-weight fallback TTS with native word-level timestamps (LGPL-3.0)
+edge-tts>=6.1.12

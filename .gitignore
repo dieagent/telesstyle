@@ -1,0 +1,18 @@
+# Python & virtualenvs
+.venv/
+.venv-voice/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Large local voice model weights (downloaded on demand via voice/generate_voice.py)
+voice/models/
+*.onnx
+*.bin
+
+# Temporary render artifacts & contact sheets
+check/
+*.tmp
+.DS_Store

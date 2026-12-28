@@ -1,0 +1,27 @@
+# AGENTS.md — Instructions for AI Agents Working in `telesstyle`
+
+Welcome to **`telesstyle`**, the reverse-engineered pure-code vertical motion-graphics & realistic voiceover production system for **TELES ADS** (`telesads.com`, `@TelesAdsx`).
+
+## Golden Rules (Non-Negotiable)
+1. **100% Pure Code Video**: Render all frames deterministically in JavaScript via `skills/director/scripts/direct.mjs` (HTML5 Canvas 2D / Three.js r170 + headless Chrome + FFmpeg). Do **not** use paid AI video generators.
+2. **100% Free Realistic Voice**: Generate narration with `voice/generate_voice.py` using `--engine kokoro` (local CPU Kokoro-82M ONNX, Apache 2.0) or `--engine edge` (zero-download Edge-TTS fallback). Do **not** require paid TTS API keys.
+3. **100% Procedural SFX**: Synthesize 48 kHz stereo foley & transitions with `skills/director/lib/sound.js`.
+4. **Match the Style Bible**: Read `STYLE_BIBLE.md` and `skills/teles-video-director/SKILL.md` before writing any `film.js`.
+
+## Where Everything Lives
+- `STYLE_BIBLE.md` — Reverse-engineered visual, color, typography, camera, transition, UI, and 15s retention pacing system.
+- `analysis/scene-by-scene-prompts.md` — Shot-by-shot analysis & AI video prompts for all 5 benchmark reference videos.
+- `skills/director/` — Complete zero-dependency Director rendering engine (`direct.mjs`, `motion.js`, `stage.js`, `sound.js`, `three.js`).
+- `skills/teles-video-director/SKILL.md` — Master workflow uniting Director + Style Bible + Free Voice.
+- `skills/postiz-publisher/SKILL.md` + `scripts/postiz_publish.mjs` — Optional Postiz Public API publisher.
+- `voice/` — `generate_voice.py`, `VOICE_MODELS.md`, `requirements.txt`.
+- `examples/teles-ads-15s/` — Complete working 15-second (1080×1920, 30fps) TELES ADS promo video + build script.
+- `RESEARCH_REPOS.md` — Curated reference repos for code-only motion graphics and free realistic voices.
+
+## Fast-Start: Make a New 10–15s Video
+1. Verify tools: `node skills/director/scripts/direct.mjs doctor`
+2. Set up voice venv once: `uv venv .venv-voice && uv pip install --python .venv-voice/bin/python -r voice/requirements.txt`
+3. Copy `examples/teles-ads-15s/` to `examples/<new-slug>/`.
+4. Edit `script.json` and run `voice/generate_voice.py` to get `audio/vo.wav` + `audio/timing.json`.
+5. Update `film.js` scenes & timestamps to match `audio/timing.json`.
+6. Run `examples/<new-slug>/build.sh` (checks, renders 1080×1920 @ 30fps, mixes VO + procedural SFX, outputs final MP4).

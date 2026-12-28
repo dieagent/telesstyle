@@ -1,0 +1,103 @@
+# TELES ADS Style Bible (`telesstyle`)
+
+Reverse-engineered from 5 benchmark vertical (9:16) motion-graphics reels. Every visual, camera, typography, UI, and audio rule below is designed to be executed **100% in code** (HTML5 Canvas 2D / Three.js r170 via `skills/director/`) paired with **free local realistic TTS** (`kokoro-onnx`) and **48 kHz procedural SFX** (`skills/director/lib/sound.js`).
+
+---
+
+## 1. Visual Identity & The 4 Core Sub-Styles
+
+The TELES ADS visual language blends four distinct yet cohesive sub-styles across a 10–15 second vertical retention arc:
+
+| Sub-Style | Primary Canvas | Signature Elements | Role in a 15s Reel |
+|---|---|---|---|
+| **A. Editorial Architectural Grid** (Videos 1, 3, 4) | Off-white `#F7F7F5` with thin `1px` `#E2E2DC` 64px architectural grid + subtle dark geometric/botanical corner anchors | Bold sans + serif italic contrast, soft bottom-right overhead drop shadows, ticking glowing counters, animated 2D bar/line charts, dashed callout pills | **Hook (0–2.5s) & Data Proof (2.5–6.0s)** |
+| **B. SaaS / Fintech Bento UI** (Video 5) | Clean `#F8FAFC` / `#FFFFFF` or vivid accent wipe (`#16A34A`, `#2563EB`) | Rounded bento cards (`24–28px` radius), animated macOS/iOS cursor hover & click, green `LIVE` / `Received` sparkle badges, slot-machine rolling KPI counters, self-drawing sparklines | **Product / ROI Proof (6.0–10.5s)** |
+| **C. High-Contrast Red/Black Kinetic** (Video 2) | Stark `#0B0B0D` dark canvas with faint `rgba(255,255,255,0.06)` perspective/3D grid | Aggressive word-by-word illumination, white-to-red (`#EF4444`) emphasis shifts with soft bloom, rapid scale punch, hard cuts & glitch swipes | **Climax / Pattern Interrupt (10.5–13.0s)** |
+| **D. Minimalist 3D Monochrome / Dark Lockup** (Videos 1, 3) | Deep `#0A0D12` textured liquid/gradient or crisp monochrome studio | High-contrast geometric brand mark, clean white wordmark + URL + handle, final low-end sonic thud | **Brand Outro (13.0–15.0s)** |
+
+---
+
+## 2. Color System (Exact Hex Tokens)
+
+### Light / Editorial Mode
+- **Canvas Off-White**: `#F7F7F5` (never raw `#FFFFFF` for full backgrounds — prevents Director `BURNT OUT` and preserves shadow depth)
+- **Architectural Grid Line**: `#E2E2DC` (`1px` stroke, `64px` spacing; major crosshairs every `256px` in `#D0D0C8`)
+- **Primary Ink (Headlines)**: `#111318`
+- **Secondary Ink (Body / Sub-labels)**: `#4B5563`
+- **Deep Navy Accent (Hook Pills / Key Words)**: `#14213D`
+- **Soft Studio Drop Shadow**: `rgba(15, 23, 42, 0.14)` offset `(10px, 16px)`, blur `28px`
+
+### Accent & Data Visualization Tokens
+- **Signal Red (Climax / Emphasis)**: `#EF4444` (glow `rgba(239, 68, 68, 0.45)`)
+- **Telegram / SaaS Blue**: `#229ED9` and `#2563EB`
+- **Fintech / Live Green**: `#16A34A` (pill bg `#DCFCE7`, text `#15803D`)
+- **Glowing Counter Orange**: `#F97316` (glow `rgba(249, 115, 22, 0.38)`)
+- **Editorial Purple**: `#7C3AED`
+- **Lime Highlight**: `#84CC16`
+
+### Dark / Kinetic Mode
+- **Void Black**: `#0B0B0D`
+- **Elevated Card Dark**: `#16181F` (border `1px solid rgba(255,255,255,0.10)`)
+- **Dark Grid Line**: `rgba(255,255,255,0.06)`
+- **Crisp White Type**: `#F8FAFC`
+
+---
+
+## 3. Typography System
+
+- **Primary Display Sans**: `Inter`, `SF Pro Display`, `system-ui`, `-apple-system`, `Helvetica Neue`, `sans-serif`
+  - **Weight Contrast Rule**: Alternate `800–900` (Black/ExtraBold) for punch words with `400–500` (Regular/Medium) for setup words. Tight tracking (`-0.03em` on headlines).
+- **Editorial Accent Serif Italic**: `Georgia`, `Playfair Display`, `Times New Roman`, `serif` (`italic 600`)
+  - Paired directly beside heavy sans-serif (`"Telegram Ads" [900 sans] + "That Actually Scale" [italic serif]`) — signature of Reference Video 4.
+- **Tabular Numerals**: Always use monospace or tabular spacing for ticking counters and slot-machine ROI cards (`950M+`, `3.8x`, `$0.02`) so digits never jitter horizontally.
+- **Vertical Safe Zones (1080×1920)**:
+  - Top safe margin: `180px` (avoids status bar / platform chrome)
+  - Bottom safe margin: `280px` (avoids TikTok/Reels/Shorts captions & buttons)
+  - Left/Right safe margin: `84px`
+
+---
+
+## 4. Motion, Easing & Spring Physics
+
+Never use linear motion (except real mechanical ticks/clocks). Every move obeys anticipation -> impulse -> settle:
+
+| Motion Type | Director `ease` / Formula | Duration | Notes |
+|---|---|---|---|
+| **Text Slam / Kinetic Reveal** | `pull: 0.10, ease: 'launch'` or cubic-bezier `(0.16, 1, 0.3, 1)` | `0.24–0.38s` | Pair with vertical motion blur or opacity ramp + `thud`/`pop` SFX on landing |
+| **Bento Card Pop-In** | Spring overshoot `1 - e^(-7t) * cos(11t)` (subtle 4–6% overshoot) | `0.35–0.45s` | Stagger stacked cards by `0.08–0.12s` |
+| **Whip-Pan Transition** | `ease: 'io'` across `1920px` Y or `1080px` X | `0.28–0.42s` | Add directional streak/motion blur at peak velocity + `whoosh` SFX at peak |
+| **Cursor Click & Badge Sparkle** | Move `0.35s (io)` -> press scale `0.92` (`0.08s`) -> release `1.0` + 6 radial sparkle lines | `0.55s total` | Sync `click` SFX at press frame, `chime`/`pop` at badge reveal |
+| **Slot-Machine / Ticking Counter** | Power ease-out `1 - (1 - p)^3` over `1.1–1.4s` | `1.2s` | Emit `tick` SFX every 0.12s during climb, `pop` on lock |
+| **Self-Drawing Chart / Arrow** | `ease: 'out'` stroke-dashoffset / polyline progress `0 -> 1` | `0.7–1.0s` | Bars grow staggered `0.07s` apart before arrow draws across peaks |
+
+---
+
+## 5. Signature Transitions
+
+1. **Vertical Whip-Pan Down** (Editorial Grid -> Data Proof): Continuous architectural grid scrolls rapidly upward (`-1920px`) with vertical blur lines, giving the illusion of one infinite architectural poster.
+2. **Diagonal / Zoom Bento Wipe** (Data Proof -> SaaS UI): Card scales up and wipes diagonally into a crisp bento workspace.
+3. **Hard Cut to Dark Mode** (SaaS UI -> High-Contrast Red/Black): Instant 1-frame cut from `#F7F7F5` to `#0B0B0D` on a strong vocal downbeat + heavy `hit`/`thud` SFX.
+4. **Radial Iris / Smooth Push Lockup** (Dark Mode -> Outro): Clean radial scale-in to brand mark + URL + X handle.
+
+---
+
+## 6. 15-Second Vertical Retention Pacing Formula
+
+| Segment | Time | Frames (@30fps) | Visual Goal | Audio / VO Goal |
+|---|---|---|---|---|
+| **1. Hook** | `0.0–2.5s` | `0–75` | Immediate visual anchor on frame 0 (never black). Bold pill + high-contrast sans/serif headline slam. | Punchy pattern-interrupt opening line + `whoosh` + `thud` |
+| **2. Data Proof** | `2.5–6.0s` | `75–180` | Vertical whip-pan into ticking counter + animated bar/line chart + 3 staggered dashed badges. | Credibility stat + rapid `tick` SFX + ascending `pop`s |
+| **3. SaaS Bento UI** | `6.0–10.5s` | `180–315` | Interactive Telegram Ad card, animated cursor click -> green `LIVE` sparkle badge -> rolling ROAS/CPC cards. | Product mechanism + `click` + `chime` + `pop` |
+| **4. High-Contrast Climax** | `10.5–13.0s` | `315–390` | Hard cut to `#0B0B0D` dark 3D grid, word-by-word illumination, glowing red hero word. | Emotional punchline + `hit` + `riser` |
+| **5. Brand Outro** | `13.0–15.0s` | `390–450` | Clean `TELES ADS` geometric mark, `telesads.com`, `@TelesAdsx`, hold cleanly to final frame. | Crisp CTA + resolving `chime` + clean fade |
+
+---
+
+## 7. Audio & Voiceover Rules
+
+1. **Voiceover First**: Generate realistic VO with `voice/generate_voice.py --engine kokoro --voice am_michael` (or `--engine edge`) and inspect `timing.json` so every scene cut lands on a natural phrase boundary.
+2. **Procedural SFX**: Synthesize 48 kHz stereo SFX with `skills/director/lib/sound.js` (`whoosh`, `thud`, `tick`, `click`, `pop`, `chime`, `hit`, `riser`).
+3. **Final Mix Levels (FFmpeg)**:
+   - Voiceover: foreground, clear, high-pass at `80 Hz`, gentle compression, `-14 LUFS` target.
+   - Procedural SFX + subtle bed: ducked `-9 to -12 dB` under voice so every word is effortlessly intelligible on phone speakers.
+   - Output codec: H.264 (`libx264`, `yuv420p`, `crf 18`), AAC stereo `48 kHz` `192 kbps`, `-movflags +faststart`.
