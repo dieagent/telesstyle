@@ -4,6 +4,10 @@ Reverse-engineered from 5 benchmark vertical (9:16) motion-graphics reels. Every
 
 ---
 
+> **MANDATORY LOGO RULE:** Every TELES ADS video MUST display the official agency logo (`assets/custom/brand/telesads-official-logo.png`) on the final end-card / outro beat. Never invent, draw, or substitute a random or placeholder logo.
+
+---
+
 ## 1. Visual Identity & The 4 Core Sub-Styles
 
 The TELES ADS visual language blends four distinct yet cohesive sub-styles across a 10–15 second vertical retention arc:
@@ -133,3 +137,12 @@ Never use linear motion (except real mechanical ticks/clocks). Every move obeys 
 - **Typography**: Pair heavy tight-tracked sans (`Inter` 900 with metallic obsidian vertical gradient fills) against refined editorial serif italics (`Playfair Display` italic). Maintain generous negative space and verify zero overlap with 3D assets.
 - **Studio Lighting & Foreground DoF**: Light architectural canvases use a warm radial studio spotlight (`#FFFFFF → #F2F2EC → #D5D6CE`), fine dashed drafting lines, sweeping translucent ribbon arcs, and large soft-blurred (`ctx.filter = 'blur(6.5px)'`) dark botanical silhouettes in opposite corners for real foreground parallax depth.
 - **Velocity-Driven Whip-Pan Motion Blur**: Render directional vertical optical streaks and translucent velocity wash proportional to `panVel` during whip-pans, alongside Director's `--blur 4` multi-sample shutter averaging.
+
+---
+
+## 9. Custom Asset Library & Official Logo
+
+- Consult `assets/manifest.json` and browse `assets/custom/` (`backgrounds/`, `3d-packs/`, `brand/`, `stickers-and-cutouts/`, `icons-and-ui/`) **before** drawing procedural primitives; prefer the supplied real assets for backgrounds, props, stickers, and UI.
+- Composite by the manifest `background` field: `screen`/`lighten` for black-background assets, `multiply`/`darken` or luminance keying for white-background assets (see `assets/README.md`).
+- **Brand Outro (13.0–15.0s):** the end-card must show the official agency logo `assets/custom/brand/telesads-official-logo.png` (glossy black rounded-square 3D tile, "TELESADS / ADVISORY / EXPLICIT CONTENT"), optionally with `telesads.com` and `@TelesAdsx`. Never invent, draw, or substitute a random or placeholder logo.
+

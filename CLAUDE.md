@@ -3,6 +3,8 @@
 Welcome to **`telesstyle`**, the reverse-engineered pure-code vertical motion-graphics & realistic voiceover production system for **TELES ADS** (`telesads.com`, `@TelesAdsx`).
 
 ## Golden Rules (Non-Negotiable)
+
+> **MANDATORY LOGO RULE:** Every TELES ADS video MUST display the official agency logo (`assets/custom/brand/telesads-official-logo.png`) on the final end-card / outro beat. Never invent, draw, or substitute a random or placeholder logo.
 1. **100% Pure Code Video**: Render all frames deterministically in JavaScript via `skills/director/scripts/direct.mjs` (HTML5 Canvas 2D / Three.js r170 + headless Chrome + FFmpeg). Do **not** use paid AI video generators.
 2. **100% Free Realistic Voice**: Generate narration with `voice/generate_voice.py` using `--engine kokoro` (local CPU Kokoro-82M ONNX, Apache 2.0) or `--engine edge` (zero-download Edge-TTS fallback). Do **not** require paid TTS API keys.
 3. **100% Procedural SFX**: Synthesize 48 kHz stereo foley & transitions with `skills/director/lib/sound.js`.
@@ -17,11 +19,13 @@ Welcome to **`telesstyle`**, the reverse-engineered pure-code vertical motion-gr
 - `voice/` — `generate_voice.py`, `VOICE_MODELS.md`, `requirements.txt`.
 - `examples/teles-ads-15s/` — Complete working 15-second (1080×1920, 30fps) TELES ADS promo video + build script.
 - `RESEARCH_REPOS.md` — Curated reference repos for code-only motion graphics and free realistic voices.
+- `assets/manifest.json` + `assets/custom/` — 67 indexed custom assets (backgrounds, 3D packs, stickers/cutouts, icons/UI) and the official logo `assets/custom/brand/telesads-official-logo.png`. **Check these first before drawing procedural primitives.**
+- `assets/README.md` — Asset directory breakdown, tables, and blend-mode usage tips.
 
 ## Fast-Start: Make a New 10–15s Video
 1. Verify tools: `node skills/director/scripts/direct.mjs doctor`
 2. Set up voice venv once: `uv venv .venv-voice && uv pip install --python .venv-voice/bin/python -r voice/requirements.txt`
 3. Copy `examples/teles-ads-15s/` to `examples/<new-slug>/`.
 4. Edit `script.json` and run `voice/generate_voice.py` to get `audio/vo.wav` + `audio/timing.json`.
-5. Update `film.js` scenes & timestamps to match `audio/timing.json`.
+5. Update `film.js` scenes & timestamps to match `audio/timing.json`. Look up `assets/manifest.json` and reuse assets from `assets/custom/` before drawing procedural primitives, and place `assets/custom/brand/telesads-official-logo.png` on the final end-card / outro beat.
 6. Run `examples/<new-slug>/build.sh` (checks, renders 1080×1920 @ 30fps, mixes VO + procedural SFX, outputs final MP4).

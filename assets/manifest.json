@@ -1,0 +1,1512 @@
+{
+  "schema_version": 1,
+  "generated": "2026-12-29",
+  "description": "Machine-readable index of TELES ADS visual assets. Check this file and assets/custom/ before drawing procedural primitives.",
+  "official_logo": "assets/custom/brand/telesads-official-logo.png",
+  "official_logo_rule": "Every TELES ADS video MUST display the official agency logo (assets/custom/brand/telesads-official-logo.png) on the final end-card / outro beat. Never invent, draw, or substitute a random or placeholder logo.",
+  "categories": {
+    "backgrounds": "assets/custom/backgrounds/",
+    "3d-packs": "assets/custom/3d-packs/",
+    "brand": "assets/custom/brand/",
+    "stickers-and-cutouts": "assets/custom/stickers-and-cutouts/",
+    "icons-and-ui": "assets/custom/icons-and-ui/"
+  },
+  "counts": {
+    "uploads_received": 75,
+    "exact_duplicates_removed": 8,
+    "unique_custom_assets": 67,
+    "by_category": {
+      "backgrounds": 13,
+      "3d-packs": 17,
+      "brand": 1,
+      "stickers-and-cutouts": 22,
+      "icons-and-ui": 14
+    }
+  },
+  "blend_modes": {
+    "dark": "Use globalCompositeOperation = \"screen\" or \"lighten\" to drop the black background.",
+    "light": "Use globalCompositeOperation = \"multiply\" or \"darken\" to drop the white background, or luminance-key to alpha.",
+    "checkerboard": "Checkerboard is baked into the JPEG (not real transparency). Remove it with a mask/chroma approach or crop before compositing.",
+    "gradient": "Full-bleed background plates; draw cover-scaled behind content."
+  },
+  "assets": [
+    {
+      "path": "assets/custom/backgrounds/bg-abstract-blue-purple-gradient.jpg",
+      "category": "backgrounds",
+      "filename": "bg-abstract-blue-purple-gradient.jpg",
+      "width": 674,
+      "height": 1200,
+      "format": "jpg",
+      "size_kb": 159.2,
+      "background": "gradient",
+      "description": "Abstract soft gradient with periwinkle/blue glow blobs fading into dark charcoal at the bottom.",
+      "tags": [
+        "gradient",
+        "abstract",
+        "blue",
+        "purple",
+        "dark",
+        "glow"
+      ],
+      "sha256": "89d9cfd95851d44b90280c16879237bb18d0a590f6a2cd41d2dcff33c6f67e2c",
+      "source_upload": "568615b6.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-animated-hourglass-halftone-purple.gif",
+      "category": "backgrounds",
+      "filename": "bg-animated-hourglass-halftone-purple.gif",
+      "width": 1080,
+      "height": 1920,
+      "format": "gif",
+      "size_kb": 7955.1,
+      "background": "gradient",
+      "description": "Animated GIF (1080x1920, 44 frames, ~5.0s, loops): split composition with a halftone hourglass, clock, star and halftone dots on grey left, purple gradient with light streaks on right.",
+      "tags": [
+        "animated",
+        "gif",
+        "hourglass",
+        "halftone",
+        "purple",
+        "clock",
+        "time",
+        "vertical"
+      ],
+      "sha256": "f5b795d138632396bec4a3e9a3e28c9b97403bc5ec50913abe1517b742d212ae",
+      "source_upload": "016831c4.gif",
+      "animated": true,
+      "frames": 44,
+      "duration_s": 5.01
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-blue-gradient-diagonal.jpg",
+      "category": "backgrounds",
+      "filename": "bg-blue-gradient-diagonal.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 57.7,
+      "background": "gradient",
+      "description": "Smooth blue gradient from pale steel blue at the top to deep royal blue at the bottom.",
+      "tags": [
+        "gradient",
+        "blue",
+        "smooth",
+        "cool"
+      ],
+      "sha256": "884477612b285395ad0442623554c8b5d8ffaf44a36648d5af3f1e8794b6079f",
+      "source_upload": "feb59526.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-dark-purple-vertical-gradient.jpg",
+      "category": "backgrounds",
+      "filename": "bg-dark-purple-vertical-gradient.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 28.2,
+      "background": "gradient",
+      "description": "Near-black background with a vertical magenta-purple light streak on the right.",
+      "tags": [
+        "dark",
+        "purple",
+        "magenta",
+        "gradient",
+        "streak"
+      ],
+      "sha256": "12ebf969cd7fd7b3824fb0f5f275aba10c37fe92872cf4b369de9e8e887d1ac4",
+      "source_upload": "0dda6219.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-light-grain-paper-texture.jpg",
+      "category": "backgrounds",
+      "filename": "bg-light-grain-paper-texture.jpg",
+      "width": 640,
+      "height": 1136,
+      "format": "jpg",
+      "size_kb": 85.6,
+      "background": "light",
+      "description": "Light grey/white subtle grainy paper texture.",
+      "tags": [
+        "light",
+        "grain",
+        "paper",
+        "texture",
+        "noise"
+      ],
+      "sha256": "b1875b25e7b3a051b3d8df6f0cd3dd165d1ddb065b1645776a5dbf4fb0548ed4",
+      "source_upload": "67752523.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-light-grid-dots-hashtag-barcode.jpg",
+      "category": "backgrounds",
+      "filename": "bg-light-grid-dots-hashtag-barcode.jpg",
+      "width": 445,
+      "height": 787,
+      "format": "jpg",
+      "size_kb": 23.1,
+      "background": "light",
+      "description": "Light grey background with dotted grid, window-like shadows, bold black hashtag symbols in corners and a small barcode at bottom right.",
+      "tags": [
+        "light",
+        "grid",
+        "dots",
+        "hashtag",
+        "barcode",
+        "shadow"
+      ],
+      "sha256": "dd3bfdabd76f63df2f03547283a8450315e858a9ce948a47a1f09181bd8e68dd",
+      "source_upload": "9f02ba0c.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-light-grid-pastel-blobs.jpg",
+      "category": "backgrounds",
+      "filename": "bg-light-grid-pastel-blobs.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 41.5,
+      "background": "light",
+      "description": "Off-white background with a faint grid and soft pink and blue pastel gradient blobs.",
+      "tags": [
+        "light",
+        "grid",
+        "pastel",
+        "pink",
+        "blue",
+        "soft"
+      ],
+      "sha256": "a3485dc1d73b3c998f32620d1488a1158ff4368f09f814fcd36461a5b6257e65",
+      "source_upload": "2cf651c1.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-light-grid-soft-shadow.jpg",
+      "category": "backgrounds",
+      "filename": "bg-light-grid-soft-shadow.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 20.1,
+      "background": "light",
+      "description": "White background with a faint grey grid and soft blurred diagonal shadow shapes.",
+      "tags": [
+        "light",
+        "grid",
+        "shadow",
+        "soft",
+        "white"
+      ],
+      "sha256": "690a4cb8caaa3ecd4ab5f8597c5f141dce211a787d78b40a71f8bb7bde19ea92",
+      "source_upload": "53f94c32.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-lime-neon-grid-blobs.jpg",
+      "category": "backgrounds",
+      "filename": "bg-lime-neon-grid-blobs.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 48.1,
+      "background": "dark",
+      "description": "Black background with a faint grid and soft lime/neon-yellow blurred organic blobs.",
+      "tags": [
+        "dark",
+        "grid",
+        "lime",
+        "neon",
+        "blobs",
+        "glow"
+      ],
+      "sha256": "3b0d68745fc3f78fe921647b36e7bde4d12eda79bb9598b4ec76b5298d50133c",
+      "source_upload": "4f21c005.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-purple-glow-arc.jpg",
+      "category": "backgrounds",
+      "filename": "bg-purple-glow-arc.jpg",
+      "width": 736,
+      "height": 1472,
+      "format": "jpg",
+      "size_kb": 31.1,
+      "background": "gradient",
+      "description": "Deep purple gradient with a glowing lavender curved arc sweeping from the lower left.",
+      "tags": [
+        "gradient",
+        "purple",
+        "arc",
+        "glow",
+        "curve"
+      ],
+      "sha256": "5e89683fcd5d17a0c48807b0cb1944d7eb7f0fd682fedf78f44fcf855c6293be",
+      "source_upload": "cad929ed.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-purple-grid-fade.jpg",
+      "category": "backgrounds",
+      "filename": "bg-purple-grid-fade.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 60.3,
+      "background": "gradient",
+      "description": "Purple perspective grid fading from dark at the top into bright violet at the bottom.",
+      "tags": [
+        "purple",
+        "grid",
+        "fade",
+        "gradient",
+        "perspective"
+      ],
+      "sha256": "cb8e46117e664ef9e412b6daf130140f2baa0b881f2b0a46e335b17ba35d5122",
+      "source_upload": "b4721965.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-purple-neon-waves.jpg",
+      "category": "backgrounds",
+      "filename": "bg-purple-neon-waves.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 317.0,
+      "background": "dark",
+      "description": "Dark navy background with glowing purple neon wavy ribbon lines.",
+      "tags": [
+        "dark",
+        "purple",
+        "neon",
+        "waves",
+        "glow",
+        "lines"
+      ],
+      "sha256": "be06f524477e3c54fa3525704e75ba476a4f4bfc180494401b3cc4984f4a08d3",
+      "source_upload": "57382ec2.jpg"
+    },
+    {
+      "path": "assets/custom/backgrounds/bg-purple-stars-grid.jpg",
+      "category": "backgrounds",
+      "filename": "bg-purple-stars-grid.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 110.5,
+      "background": "gradient",
+      "description": "Purple gradient with white sparkle stars, starbursts and a small grid patch.",
+      "tags": [
+        "purple",
+        "stars",
+        "sparkle",
+        "grid",
+        "gradient"
+      ],
+      "sha256": "bd65f956e5ee6b0216878ba5cea4ff4f0da4cd4d61587c33c17a539f4c9b9b60",
+      "source_upload": "0fb6bcc8.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-folder-graffiti-silver.jpg",
+      "category": "3d-packs",
+      "filename": "3d-folder-graffiti-silver.jpg",
+      "width": 600,
+      "height": 600,
+      "format": "jpg",
+      "size_kb": 21.0,
+      "background": "light",
+      "description": "Silver 3D folder covered in black marker graffiti/tags, slightly open.",
+      "tags": [
+        "3d",
+        "folder",
+        "graffiti",
+        "silver",
+        "prop",
+        "street"
+      ],
+      "sha256": "2f9f75753f83733ffc0cea6e72fd6e2cfba26fc6275e693dc3e2c5734e281e70",
+      "source_upload": "0db66e3e.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-folder-graphic-design-silver.jpg",
+      "category": "3d-packs",
+      "filename": "3d-folder-graphic-design-silver.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 18.3,
+      "background": "light",
+      "description": "Silver metallic 3D folder labelled \"GRAPHIC DESIGN\" on light grey.",
+      "tags": [
+        "3d",
+        "folder",
+        "silver",
+        "graphic design",
+        "prop"
+      ],
+      "sha256": "caa18c0dd7359fec0a62603f6150eadd0e48b15ac76952021f2deeeba08e5a8b",
+      "source_upload": "d829dea5.jpg",
+      "duplicate_uploads_skipped": [
+        "96e826af.jpg"
+      ]
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-folder-macos-blue.jpg",
+      "category": "3d-packs",
+      "filename": "3d-folder-macos-blue.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 11.6,
+      "background": "light",
+      "description": "Blue macOS-style 3D folder on white.",
+      "tags": [
+        "3d",
+        "folder",
+        "macos",
+        "blue",
+        "files"
+      ],
+      "sha256": "7ab4727459173d41b2c9fce003de821362e6a2d780350fa03f3a15094df723c0",
+      "source_upload": "f19810c8.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-blue-glass-cursors-heart.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-blue-glass-cursors-heart.jpg",
+      "width": 736,
+      "height": 484,
+      "format": "jpg",
+      "size_kb": 26.4,
+      "background": "light",
+      "description": "Six blue glass 3D icons: cursor arrows, heart chat bubble, star, lightning bolt, battery, pixel heart.",
+      "tags": [
+        "3d",
+        "icons",
+        "glass",
+        "blue",
+        "cursor",
+        "heart",
+        "star",
+        "lightning"
+      ],
+      "sha256": "a8c77d905bb7ca71aafc0d380b5ba7df3f3de07dd7b198fd7f9b3efbb18b06a1",
+      "source_upload": "42f86795.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-blue-glass-grid-a.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-blue-glass-grid-a.jpg",
+      "width": 736,
+      "height": 1104,
+      "format": "jpg",
+      "size_kb": 54.7,
+      "background": "light",
+      "description": "Grid of ~16 translucent blue glass 3D icons (folders, documents, charts) on pale blue.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "glass",
+        "blue",
+        "light"
+      ],
+      "sha256": "cdb7ccc4e9dab6591f410391f8b3089f20a72c20233267475c0a055592ea8928",
+      "source_upload": "1194bc3e.jpg",
+      "duplicate_uploads_skipped": [
+        "cdae94e2.jpg"
+      ]
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-blue-glass-grid-b.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-blue-glass-grid-b.jpg",
+      "width": 736,
+      "height": 1104,
+      "format": "jpg",
+      "size_kb": 37.8,
+      "background": "light",
+      "description": "Grid of ~15 translucent blue glass 3D icons (arrows, documents, folders, charts) on pale blue.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "glass",
+        "blue",
+        "light"
+      ],
+      "sha256": "988fc7f41354e4a4037cd5666ba90cef6c6fef753eaed50b48169f9b1b002e35",
+      "source_upload": "9b43a87a.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-blue-glass-grid-c.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-blue-glass-grid-c.jpg",
+      "width": 736,
+      "height": 1104,
+      "format": "jpg",
+      "size_kb": 46.4,
+      "background": "light",
+      "description": "Grid of ~12 translucent blue glass 3D icons (folders, charts, documents) on pale blue.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "glass",
+        "blue",
+        "light"
+      ],
+      "sha256": "8e6725b46369578cb37d4c6bfb2d6bbd0bc8136976971ad4c28a464c0c3dd2f7",
+      "source_upload": "50001af0.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-blue-glass-grid-d.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-blue-glass-grid-d.jpg",
+      "width": 736,
+      "height": 1104,
+      "format": "jpg",
+      "size_kb": 48.2,
+      "background": "light",
+      "description": "Grid of ~12 translucent blue glass 3D icons (lock, rocket, butterfly, charts) on pale blue.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "glass",
+        "blue",
+        "lock",
+        "rocket"
+      ],
+      "sha256": "9097bdb622a8f013e218e472938b492fd04653e829339fd55723d4e8f7bbb4e7",
+      "source_upload": "1d462273.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-blue-objects-row.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-blue-objects-row.jpg",
+      "width": 736,
+      "height": 414,
+      "format": "jpg",
+      "size_kb": 31.5,
+      "background": "light",
+      "description": "Blue glossy 3D objects: rocket, folder, laptop, infinity, document, truck, globe, airplane on pale blue.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "blue",
+        "rocket",
+        "globe",
+        "airplane"
+      ],
+      "sha256": "cbfbaa230a97ce9101149b7a2a69bc53693889e5dd3737978479130104f18532",
+      "source_upload": "b51d9d7b.jpg",
+      "duplicate_uploads_skipped": [
+        "66ab0e6b.jpg"
+      ]
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-colorful-light.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-colorful-light.jpg",
+      "width": 735,
+      "height": 820,
+      "format": "jpg",
+      "size_kb": 32.9,
+      "background": "light",
+      "description": "Sheet of ~25 colorful 3D icons (folders, charts, envelopes, documents) on off-white.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "sheet",
+        "light",
+        "colorful"
+      ],
+      "sha256": "d19740e4f68b2f2c9cc7f79c37c1e182657461f9af496e2f3351b40ffcbce5e3",
+      "source_upload": "d5c5147c.jpg",
+      "duplicate_uploads_skipped": [
+        "57b29a65.jpg"
+      ]
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-dark-business.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-dark-business.jpg",
+      "width": 736,
+      "height": 920,
+      "format": "jpg",
+      "size_kb": 63.1,
+      "background": "dark",
+      "description": "Sheet of ~20 glossy 3D business icons (folders, envelopes, charts, locks) on dark navy.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "sheet",
+        "dark",
+        "business"
+      ],
+      "sha256": "88a6bfa9bad07193b327c20b3735b81172f1a772c67605982747104581ca2b4d",
+      "source_upload": "40c74f43.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-dark-devices.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-dark-devices.jpg",
+      "width": 736,
+      "height": 920,
+      "format": "jpg",
+      "size_kb": 63.8,
+      "background": "dark",
+      "description": "Sheet of ~20 glossy 3D icons (folders, devices, locks, documents) in blue/purple on dark navy.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "sheet",
+        "dark",
+        "devices"
+      ],
+      "sha256": "9f8e37a1ecfedff0cca0f0b00fdd8eab3eebfbdfc56464bad50a5f7a163a617e",
+      "source_upload": "d39ceb20.jpg",
+      "duplicate_uploads_skipped": [
+        "50a1f3d6.jpg"
+      ]
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-dark-purple-blue.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-dark-purple-blue.jpg",
+      "width": 736,
+      "height": 920,
+      "format": "jpg",
+      "size_kb": 67.6,
+      "background": "dark",
+      "description": "Sheet of ~20 glossy 3D icons (folders, charts, rockets, envelopes, globes) in purple/blue on dark navy.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "sheet",
+        "dark",
+        "purple",
+        "blue"
+      ],
+      "sha256": "d54cd5db49d42d03892b8c010b6bd77f42743e3c50630eb5fee44f016dbcf180",
+      "source_upload": "ad481d01.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-neon-communication.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-neon-communication.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 37.0,
+      "background": "dark",
+      "description": "Four neon-blue outlined 3D icons on dark: headphones, chat bubbles, megaphone, robot assistant.",
+      "tags": [
+        "3d",
+        "icons",
+        "neon",
+        "dark",
+        "headphones",
+        "chat",
+        "megaphone",
+        "robot",
+        "ai"
+      ],
+      "sha256": "2a7de1ac36339aed9fc644379b1a02e50455505ea8da72a8545648009f8cdff4",
+      "source_upload": "1ed6be3b.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-purple-finance-black.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-purple-finance-black.jpg",
+      "width": 736,
+      "height": 1104,
+      "format": "jpg",
+      "size_kb": 62.8,
+      "background": "dark",
+      "description": "Six purple glossy 3D finance icons on black: piggy bank, bank building, cash, gold pyramid, flame, telephone.",
+      "tags": [
+        "3d",
+        "icons",
+        "purple",
+        "finance",
+        "money",
+        "bank",
+        "black",
+        "dark"
+      ],
+      "sha256": "ccc8544913d296a5645b77f30df966da7f13d2c35ffc4d372e31c107e9c3f583",
+      "source_upload": "e2a6c775.jpg"
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-icon-pack-purple-productivity.jpg",
+      "category": "3d-packs",
+      "filename": "3d-icon-pack-purple-productivity.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 53.3,
+      "background": "light",
+      "description": "Grid of 9 purple 3D icons: bar chart, checkmark, joystick, lock, folder, document, card, link, battery on white.",
+      "tags": [
+        "3d",
+        "icons",
+        "pack",
+        "purple",
+        "productivity",
+        "light"
+      ],
+      "sha256": "891f88a0b2dd9cd06950846ecc33a0d8bbb547c12ae643f177076fe0adfe3f6a",
+      "source_upload": "93c2eeb5.jpg",
+      "duplicate_uploads_skipped": [
+        "65dd1778.jpg"
+      ]
+    },
+    {
+      "path": "assets/custom/3d-packs/3d-magnifying-glass.jpg",
+      "category": "3d-packs",
+      "filename": "3d-magnifying-glass.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 15.7,
+      "background": "light",
+      "description": "3D magnifying glass with black handle and silver rim on white.",
+      "tags": [
+        "3d",
+        "magnifying glass",
+        "search",
+        "prop",
+        "inspect"
+      ],
+      "sha256": "d6fcce3d7f103ebf98e40155638f3c43f59728208624f4ff55c9051503015771",
+      "source_upload": "92c51697.jpg"
+    },
+    {
+      "path": "assets/custom/brand/telesads-official-logo.png",
+      "category": "brand",
+      "filename": "telesads-official-logo.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "png",
+      "size_kb": 542.3,
+      "background": "light",
+      "description": "OFFICIAL TELES ADS AGENCY LOGO: glossy black rounded-square 3D tile with white condensed text \"TELESADS / ADVISORY / EXPLICIT CONTENT\" on a light grey studio background. Mandatory on every video outro/end-card.",
+      "tags": [
+        "logo",
+        "brand",
+        "official",
+        "telesads",
+        "advisory",
+        "outro",
+        "end card",
+        "3d tile"
+      ],
+      "sha256": "3ea656d618f6c6508d31bf6cfd0b158c02bb6dd1cc2f367a5c112315cd71fcff",
+      "source_upload": "2e9bf7a8.png",
+      "official_logo": true,
+      "required_outro_asset": true
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/barcode-limited-edition-sticker.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "barcode-limited-edition-sticker.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 23.0,
+      "background": "dark",
+      "description": "White barcode sticker with torn corner labelled \"LIMITED EDITION\" on black.",
+      "tags": [
+        "barcode",
+        "limited edition",
+        "sticker",
+        "label",
+        "exclusive"
+      ],
+      "sha256": "7a55ad7f2c5b31a07a19967fa56e14ae6210fcd66c102b3e5e056ac8985fbfc7",
+      "source_upload": "12102947.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/chains-neon-purple-corners.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "chains-neon-purple-corners.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 20.3,
+      "background": "dark",
+      "description": "Glowing purple/pink neon chain links in the top-right and bottom-left corners on black. Small TikTok watermark \"@sim_designer\" bottom right.",
+      "tags": [
+        "chains",
+        "neon",
+        "purple",
+        "pink",
+        "corners",
+        "frame",
+        "link",
+        "watermark"
+      ],
+      "sha256": "bcfe1115fa51f0801a1f38f7b61239f14d0710b982541b202efd7e0f509d1e73",
+      "source_upload": "a6a7fd27.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/clapperboard-film.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "clapperboard-film.jpg",
+      "width": 736,
+      "height": 1104,
+      "format": "jpg",
+      "size_kb": 19.1,
+      "background": "light",
+      "description": "Black-and-white film clapperboard on white.",
+      "tags": [
+        "clapperboard",
+        "film",
+        "movie",
+        "video",
+        "production",
+        "action"
+      ],
+      "sha256": "3f04ce1c77890671aff4445dd0739c95b0b91cc7940429ed10f33e8d80fe537d",
+      "source_upload": "b6a5f7ce.jpg",
+      "duplicate_uploads_skipped": [
+        "f1cc4dad.jpg"
+      ]
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/exclamation-mark-paper-cutout.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "exclamation-mark-paper-cutout.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 10.7,
+      "background": "light",
+      "description": "Grey paper-cutout style exclamation mark with white border on white.",
+      "tags": [
+        "exclamation",
+        "attention",
+        "paper",
+        "cutout",
+        "alert"
+      ],
+      "sha256": "1e838c9c1e6e392e1a29a8677539376c41ee825c8c70340a1b4cedddf2de5fdf",
+      "source_upload": "51f154d4.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/flying-paper-pages.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "flying-paper-pages.jpg",
+      "width": 736,
+      "height": 1063,
+      "format": "jpg",
+      "size_kb": 18.8,
+      "background": "dark",
+      "description": "Two flying/falling printed paper pages on black.",
+      "tags": [
+        "paper",
+        "pages",
+        "flying",
+        "documents",
+        "falling"
+      ],
+      "sha256": "cdaaefa61fccf695e1b5baefe2eed1bcc16d61668b493cf80c225862e1963da9",
+      "source_upload": "ae41fc04.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/halftone-businessman-question-mark.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "halftone-businessman-question-mark.jpg",
+      "width": 735,
+      "height": 742,
+      "format": "jpg",
+      "size_kb": 84.1,
+      "background": "light",
+      "description": "Black-and-white halftone businessman in a suit with a question mark for a head, on white. Has a faint Adobe Stock watermark.",
+      "tags": [
+        "halftone",
+        "businessman",
+        "suit",
+        "question",
+        "mystery",
+        "cutout",
+        "watermark"
+      ],
+      "sha256": "e7d912028babe5c32edbc173ffd622abf90444f332170b2d89bc344eabcf29f2",
+      "source_upload": "369131af.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/halftone-laptop-typing-hands-sticker.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "halftone-laptop-typing-hands-sticker.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 129.2,
+      "background": "checkerboard",
+      "description": "Black-and-white halftone sticker of hands typing on a laptop with white sticker border, on a baked-in dark checkerboard.",
+      "tags": [
+        "halftone",
+        "laptop",
+        "typing",
+        "hands",
+        "sticker",
+        "work",
+        "checkerboard"
+      ],
+      "sha256": "d42e8ac2579858bc4976331946ab5063fae1e7d79afab631dd65f6962b3e89e2",
+      "source_upload": "abc6cd6a.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/heart-sticker-pink-paper.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "heart-sticker-pink-paper.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 22.6,
+      "background": "dark",
+      "description": "Pink paper heart sticker with white border on black.",
+      "tags": [
+        "heart",
+        "pink",
+        "sticker",
+        "love",
+        "like"
+      ],
+      "sha256": "c3d5d59b6983bc09eb6df2faa49dac3349e367ea36395085c2e3907fca87605e",
+      "source_upload": "adf7a32d.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/megaphone-white-yellow-bolts.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "megaphone-white-yellow-bolts.jpg",
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "size_kb": 73.2,
+      "background": "light",
+      "description": "White megaphone with yellow lightning bolts on white.",
+      "tags": [
+        "megaphone",
+        "announce",
+        "marketing",
+        "loud",
+        "promo"
+      ],
+      "sha256": "0ca4768516eb050f6ccfa69eb71cf2ce83c4d1644d6cac07d51a6c37cf45ae3e",
+      "source_upload": "08bc7c28.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/meme-muscular-wojak-flexing.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "meme-muscular-wojak-flexing.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 34.6,
+      "background": "dark",
+      "description": "Black-and-white line-art muscular meme character (wojak) flexing both arms on black.",
+      "tags": [
+        "meme",
+        "wojak",
+        "muscle",
+        "flex",
+        "strong",
+        "power"
+      ],
+      "sha256": "fcbbe6d26a0c5fe9458252d1b315e42c47fcdc44d0c974b3fc6a83eacde8bab4",
+      "source_upload": "1f3db2be.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/paper-airplane-notebook-page.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "paper-airplane-notebook-page.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 23.6,
+      "background": "dark",
+      "description": "Paper airplane folded from a lined notebook page with handwriting, on black.",
+      "tags": [
+        "paper airplane",
+        "plane",
+        "notebook",
+        "paper",
+        "send",
+        "launch"
+      ],
+      "sha256": "7eca9ad59bfb9ca4eb56c223898dd8735ea33ac5e373f47afb3eb10020c84665",
+      "source_upload": "35f8f0d5.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/peeking-hand-fingers-over-edge.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "peeking-hand-fingers-over-edge.jpg",
+      "width": 736,
+      "height": 491,
+      "format": "jpg",
+      "size_kb": 31.4,
+      "background": "checkerboard",
+      "description": "Photographic hand with fingers curled over an edge (peeking/holding) on a baked-in white/grey checkerboard.",
+      "tags": [
+        "hand",
+        "fingers",
+        "peeking",
+        "holding",
+        "photo",
+        "cutout",
+        "checkerboard"
+      ],
+      "sha256": "e93ae7a08c8073e4eee32e3e42c4b211d775d766591f2bac7a3b4b451a37c9e5",
+      "source_upload": "3b546395.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/phone-handset-coiled-cord.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "phone-handset-coiled-cord.jpg",
+      "width": 626,
+      "height": 936,
+      "format": "jpg",
+      "size_kb": 13.8,
+      "background": "light",
+      "description": "Black vintage telephone handset hanging from a coiled cord on white.",
+      "tags": [
+        "phone",
+        "handset",
+        "call",
+        "cord",
+        "retro",
+        "contact"
+      ],
+      "sha256": "236d023405d0808b949510395b18e4453ce68fbe9a736c67556afaa831583d41",
+      "source_upload": "f2ffbf8b.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/pixel-cursor-arrow-3d-white.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "pixel-cursor-arrow-3d-white.jpg",
+      "width": 736,
+      "height": 584,
+      "format": "jpg",
+      "size_kb": 29.3,
+      "background": "light",
+      "description": "Large 3D pixel-art cursor arrow, white/grey with shadow, on white.",
+      "tags": [
+        "pixel",
+        "cursor",
+        "arrow",
+        "pointer",
+        "3d",
+        "click"
+      ],
+      "sha256": "eb51afd927cceea6f927fe0b9a0bdf990094e0c9615682b16644489ff539e7db",
+      "source_upload": "f32a09f4.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/pixel-dinosaur-black.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "pixel-dinosaur-black.jpg",
+      "width": 600,
+      "height": 600,
+      "format": "jpg",
+      "size_kb": 12.4,
+      "background": "light",
+      "description": "Black pixel-art dinosaur (Chrome offline dino style) on light grey.",
+      "tags": [
+        "pixel",
+        "dinosaur",
+        "dino",
+        "game",
+        "retro"
+      ],
+      "sha256": "cfb3e21f4972de44f1beb1df903313118cf9691b087ca3d5187a1c49f53e117b",
+      "source_upload": "ea51db58.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/pixel-ghost-blue-straw-hat.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "pixel-ghost-blue-straw-hat.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 23.9,
+      "background": "dark",
+      "description": "Pixel-art blue ghost wearing a straw hat on black.",
+      "tags": [
+        "pixel",
+        "ghost",
+        "hat",
+        "8bit",
+        "sticker"
+      ],
+      "sha256": "f2dfb2c30ebc9b8a51f73c7a187e68ff6c1637dc6ede2e5f6be1c6d5d6931a03",
+      "source_upload": "5e4fa62b.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/pixel-invader-purple-speech-bubbles.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "pixel-invader-purple-speech-bubbles.jpg",
+      "width": 735,
+      "height": 450,
+      "format": "jpg",
+      "size_kb": 18.7,
+      "background": "dark",
+      "description": "Purple pixel-art space-invader character in front of two white speech bubbles on black.",
+      "tags": [
+        "pixel",
+        "invader",
+        "purple",
+        "speech bubble",
+        "chat"
+      ],
+      "sha256": "c987bd42a451550c78177430192a171661ba8e736dde0c784bf6c6824b48df9d",
+      "source_upload": "dd3cb6ee.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/pixel-orange-blob-laptop-coffee.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "pixel-orange-blob-laptop-coffee.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 14.7,
+      "background": "light",
+      "description": "Cute orange pixel blob character with a laptop and coffee mug on white.",
+      "tags": [
+        "pixel",
+        "character",
+        "laptop",
+        "coffee",
+        "cute",
+        "work"
+      ],
+      "sha256": "7bb2ac5e9b9299f85d25bea00047f79b9ef5db939d2ab5195d31a13c3b835c6d",
+      "source_upload": "505ce8f1.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/pixel-star-3d-yellow-magenta.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "pixel-star-3d-yellow-magenta.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 43.3,
+      "background": "light",
+      "description": "3D voxel yellow pixel star character on solid magenta background (chroma-key the magenta).",
+      "tags": [
+        "pixel",
+        "star",
+        "3d",
+        "voxel",
+        "magenta",
+        "character"
+      ],
+      "sha256": "37804ddde9c6284188961b35ed1ac2922185de80663fc9a6ad6f5671dc95f2a1",
+      "source_upload": "9022fdf1.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/starburst-yellow-paper.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "starburst-yellow-paper.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 18.7,
+      "background": "dark",
+      "description": "Pale yellow paper starburst / 12-point star shape on black.",
+      "tags": [
+        "starburst",
+        "star",
+        "yellow",
+        "badge",
+        "burst",
+        "highlight"
+      ],
+      "sha256": "872f05080bd4f19fca9faa97090ef1e04fc4d7c3b0f96384bc6b18d952a1dc87",
+      "source_upload": "5acd2dc7.jpg"
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/sticky-notes-yellow-red-pin.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "sticky-notes-yellow-red-pin.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 19.8,
+      "background": "light",
+      "description": "Two stacked yellow sticky notes pinned with a red push pin on white.",
+      "tags": [
+        "sticky note",
+        "yellow",
+        "pin",
+        "paper",
+        "note",
+        "collage"
+      ],
+      "sha256": "c814caabc14bee9da0a5ee83ee3e7137117a5307a585ed0e80797e648594db8f",
+      "source_upload": "147a53e5.jpg",
+      "duplicate_uploads_skipped": [
+        "4fe005cc.jpg"
+      ]
+    },
+    {
+      "path": "assets/custom/stickers-and-cutouts/tape-new-post-yellow-crossed.jpg",
+      "category": "stickers-and-cutouts",
+      "filename": "tape-new-post-yellow-crossed.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 17.1,
+      "background": "light",
+      "description": "Two crossed yellow strips of tape printed \"NEW POST\" (one blurred) on white.",
+      "tags": [
+        "tape",
+        "new post",
+        "yellow",
+        "announcement",
+        "caution"
+      ],
+      "sha256": "7aa4593aff139e2993905a0587254171700e8d0d3113357bee3cac77e6e3ea7b",
+      "source_upload": "b902139e.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/cursor-arrow-pixel-white.jpg",
+      "category": "icons-and-ui",
+      "filename": "cursor-arrow-pixel-white.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 3.8,
+      "background": "dark",
+      "description": "Small white pixel mouse cursor arrow on black.",
+      "tags": [
+        "cursor",
+        "arrow",
+        "pointer",
+        "pixel",
+        "click"
+      ],
+      "sha256": "96346cde8922279d7714dacb048f4424f7c1d5d03c5c5ce3d8faa5304b80c545",
+      "source_upload": "29054c4f.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/icon-app-thinking-person-question.jpg",
+      "category": "icons-and-ui",
+      "filename": "icon-app-thinking-person-question.jpg",
+      "width": 735,
+      "height": 415,
+      "format": "jpg",
+      "size_kb": 6.2,
+      "background": "dark",
+      "description": "Dark rounded-square app icon with a white thinking person and question mark, on black.",
+      "tags": [
+        "app icon",
+        "thinking",
+        "question",
+        "confused",
+        "icon"
+      ],
+      "sha256": "8ea978dd507e9f5eddbb5c4dbd591b6a09041c4b9de8823bec3a5faaa7e59b1f",
+      "source_upload": "aa59f209.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/icon-play-button-white-triangle.jpg",
+      "category": "icons-and-ui",
+      "filename": "icon-play-button-white-triangle.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 8.5,
+      "background": "dark",
+      "description": "White rounded play triangle on black.",
+      "tags": [
+        "play",
+        "video",
+        "triangle",
+        "button",
+        "icon"
+      ],
+      "sha256": "12495d302722b4b6390df05470829402aa7286c17ee3cd3b9e3267aab70568d2",
+      "source_upload": "08f78491.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/icon-sparkle-starburst-white.jpg",
+      "category": "icons-and-ui",
+      "filename": "icon-sparkle-starburst-white.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 12.2,
+      "background": "dark",
+      "description": "White four-point sparkle / starburst shape on black.",
+      "tags": [
+        "sparkle",
+        "star",
+        "shine",
+        "burst",
+        "icon"
+      ],
+      "sha256": "409d75a3f995421f64897f1a78beba6c22aa777a61bd8be3e7a24589e712f399",
+      "source_upload": "09df6662.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/icon-typing-indicator-bubble.jpg",
+      "category": "icons-and-ui",
+      "filename": "icon-typing-indicator-bubble.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 4.5,
+      "background": "dark",
+      "description": "Small grey speech bubble with three dots (typing indicator) on black.",
+      "tags": [
+        "typing",
+        "chat",
+        "bubble",
+        "dots",
+        "message",
+        "icon"
+      ],
+      "sha256": "8cb2c8fbcbbcec0522fc061974096aca652be5ad08cff81ab3d23b687afd5ff6",
+      "source_upload": "ff086472.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/icon-verified-badge-blue-check.jpg",
+      "category": "icons-and-ui",
+      "filename": "icon-verified-badge-blue-check.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 10.6,
+      "background": "dark",
+      "description": "Blue verified badge (scalloped seal) with white checkmark on black.",
+      "tags": [
+        "verified",
+        "badge",
+        "check",
+        "blue",
+        "trust",
+        "icon"
+      ],
+      "sha256": "015420305bd920a9bac0ad597dd082cca71db94af8e4f539c4a4b9f5b1527d85",
+      "source_upload": "8800d1f2.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/stick-figure-confused-scribble-head.jpg",
+      "category": "icons-and-ui",
+      "filename": "stick-figure-confused-scribble-head.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 10.3,
+      "background": "dark",
+      "description": "White stick figure in tie scratching head with a scribble cloud above (confused), glow, on black.",
+      "tags": [
+        "stick figure",
+        "confused",
+        "businessman",
+        "scribble",
+        "stress"
+      ],
+      "sha256": "f90dd8fc7454d0fb40618347268de7cb56edb8faec86be85b492d971d0981444",
+      "source_upload": "daa62108.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/stick-figure-decision-check-cross.jpg",
+      "category": "icons-and-ui",
+      "filename": "stick-figure-decision-check-cross.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 12.2,
+      "background": "dark",
+      "description": "White stick figure shrugging with a check mark on the left and an X on the right, soft glow, on black.",
+      "tags": [
+        "stick figure",
+        "decision",
+        "choice",
+        "check",
+        "cross",
+        "yes",
+        "no"
+      ],
+      "sha256": "6fb24a93c01b3ca9d8a76a1931e4eaf1266ce12835fe174e43d9b042fccb6d77",
+      "source_upload": "90f9adcd.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/stick-figure-thinking-question-marks.jpg",
+      "category": "icons-and-ui",
+      "filename": "stick-figure-thinking-question-marks.jpg",
+      "width": 400,
+      "height": 400,
+      "format": "jpg",
+      "size_kb": 9.7,
+      "background": "dark",
+      "description": "White thinking stick figure (hand on chin) with three question marks, on black.",
+      "tags": [
+        "stick figure",
+        "thinking",
+        "question",
+        "wonder"
+      ],
+      "sha256": "26f4c5d7fb1a28b2fd1bf7dbddd3bbdf0fb2a970b19178c4d3755f2b482b8fbc",
+      "source_upload": "dde21767.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/stick-figure-working-laptop-desk.jpg",
+      "category": "icons-and-ui",
+      "filename": "stick-figure-working-laptop-desk.jpg",
+      "width": 504,
+      "height": 360,
+      "format": "jpg",
+      "size_kb": 6.1,
+      "background": "dark",
+      "description": "White stick figure sitting at a desk working on a laptop, on black.",
+      "tags": [
+        "stick figure",
+        "laptop",
+        "work",
+        "desk",
+        "office"
+      ],
+      "sha256": "c6b1717900f6c9d3ebe9c2ed4bbeef0fab6d872790daa0fd8c150a514f0dac32",
+      "source_upload": "eaa40854.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/ui-download-pill-48kb.jpg",
+      "category": "icons-and-ui",
+      "filename": "ui-download-pill-48kb.jpg",
+      "width": 735,
+      "height": 644,
+      "format": "jpg",
+      "size_kb": 7.3,
+      "background": "light",
+      "description": "Grey pill button with download icon and \"48 kB\" text on white.",
+      "tags": [
+        "download",
+        "pill",
+        "button",
+        "ui",
+        "file size"
+      ],
+      "sha256": "f547dfa53d56a84ff298c60c489509d63291978bf931a0cc0aae2714a9cbc2e3",
+      "source_upload": "9796c29d.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/ui-ios-messages-notification-banner.jpg",
+      "category": "icons-and-ui",
+      "filename": "ui-ios-messages-notification-banner.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 9.3,
+      "background": "dark",
+      "description": "iOS-style \"MESSAGES / now\" notification banner with green Messages icon, on black.",
+      "tags": [
+        "notification",
+        "ios",
+        "messages",
+        "banner",
+        "ui",
+        "alert"
+      ],
+      "sha256": "18e0605a777b89245544ed7a4af968d3319c5f3c0f938034421581064d18e297",
+      "source_upload": "0608c858.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/ui-search-bar-rounded.jpg",
+      "category": "icons-and-ui",
+      "filename": "ui-search-bar-rounded.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 10.0,
+      "background": "light",
+      "description": "Rounded outline search bar with magnifier icon on white.",
+      "tags": [
+        "search",
+        "bar",
+        "input",
+        "ui",
+        "find"
+      ],
+      "sha256": "374bae369007579f01ba6266eb82cf04f3139a64e15aabaeede9a49d9e541fe6",
+      "source_upload": "7d81fbd1.jpg"
+    },
+    {
+      "path": "assets/custom/icons-and-ui/ui-selection-box-handles.jpg",
+      "category": "icons-and-ui",
+      "filename": "ui-selection-box-handles.jpg",
+      "width": 736,
+      "height": 736,
+      "format": "jpg",
+      "size_kb": 8.9,
+      "background": "light",
+      "description": "Thin purple rectangular selection box with resize handles (design-tool selection) on white.",
+      "tags": [
+        "selection",
+        "box",
+        "handles",
+        "ui",
+        "design tool",
+        "highlight"
+      ],
+      "sha256": "a77b52f107e1097343417b61437abe557e311dcb4c8652993f17447d668356d5",
+      "source_upload": "3cb44d3d.jpg"
+    }
+  ],
+  "reference_videos": [
+    {
+      "path": "assets/reference-videos/01-monochrome-3d-agency-grid.mp4",
+      "filename": "01-monochrome-3d-agency-grid.mp4",
+      "width": 640,
+      "height": 1136,
+      "duration_s": 33.5,
+      "size_kb": 2038.5,
+      "description": "Monochrome 3D architectural grid",
+      "analysis": "analysis/scene-by-scene-prompts.md"
+    },
+    {
+      "path": "assets/reference-videos/02-reference-17s-a.mp4",
+      "filename": "02-reference-17s-a.mp4",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 17.9,
+      "size_kb": 1263.6,
+      "description": "Reference video 2 (high-contrast red/black kinetic)",
+      "analysis": "analysis/scene-by-scene-prompts.md"
+    },
+    {
+      "path": "assets/reference-videos/03-3d-money-lantern-whip-pan.mp4",
+      "filename": "03-3d-money-lantern-whip-pan.mp4",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.0,
+      "size_kb": 448.3,
+      "description": "3D money & glowing lantern whip-pan",
+      "analysis": "analysis/scene-by-scene-prompts.md"
+    },
+    {
+      "path": "assets/reference-videos/04-reference-17s-b.mp4",
+      "filename": "04-reference-17s-b.mp4",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 17.9,
+      "size_kb": 1287.3,
+      "description": "Reference video 4 (bold sans + serif italic editorial)",
+      "analysis": "analysis/scene-by-scene-prompts.md"
+    },
+    {
+      "path": "assets/reference-videos/05-saas-fintech-bento-ui.mp4",
+      "filename": "05-saas-fintech-bento-ui.mp4",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 21.8,
+      "size_kb": 1031.3,
+      "description": "SaaS/Fintech bento UI & rolling counters",
+      "analysis": "analysis/scene-by-scene-prompts.md"
+    }
+  ]
+}

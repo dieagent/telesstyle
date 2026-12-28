@@ -16,8 +16,9 @@ telesstyle/
 ├── RESEARCH_REPOS.md                  # User reference repos + best OSS voice & motion repos
 ├── assets/
 │   ├── README.md                      # Asset library index
+│   ├── manifest.json                  # Machine-readable index of all custom assets + official logo
 │   ├── reference-videos/              # All 5 original TELES style reference MP4s
-│   └── custom/                        # Custom brand, 3D prop, icon & UI assets
+│   └── custom/                        # 67 custom assets: backgrounds/, 3d-packs/, brand/ (official logo), stickers-and-cutouts/, icons-and-ui/
 ├── analysis/
 │   └── scene-by-scene-prompts.md      # Shot-by-shot breakdown & prompts for all 5 reference videos
 ├── skills/
@@ -75,4 +76,9 @@ Output: `examples/teles-ads-15s/out/teles-ads-15s.mp4` (1080×1920, 30fps, H.264
 
 All visual references and reusable media live in [`assets/`](assets/README.md):
 - **`assets/reference-videos/`** — All 5 original TELES ADS style reference videos (`01`–`05`) mapped to [`analysis/scene-by-scene-prompts.md`](analysis/scene-by-scene-prompts.md).
-- **`assets/custom/`** — Brand logos, transparent 3D cutouts, icons, and custom assets for code-driven video compositions.
+- **`assets/custom/`** — 67 custom assets uploaded for code-driven video compositions, organized into `backgrounds/`, `3d-packs/`, `brand/`, `stickers-and-cutouts/`, and `icons-and-ui/`.
+- **`assets/manifest.json`** — Machine-readable index (path, category, dimensions, format, background type, description, tags) of every custom asset and the 5 reference videos.
+
+**Agents: check [`assets/manifest.json`](assets/manifest.json) and `assets/custom/` first, and reuse a matching real asset before drawing procedural primitives.** See [`assets/README.md`](assets/README.md) for blend-mode tips (`screen`/`lighten` for black backgrounds, `multiply` for white backgrounds).
+
+> **MANDATORY LOGO RULE:** Every TELES ADS video MUST display the official agency logo (`assets/custom/brand/telesads-official-logo.png`) on the final end-card / outro beat. Never invent, draw, or substitute a random or placeholder logo.

@@ -8,6 +8,8 @@ description: Master TELES ADS pure-code vertical video skill. Combines skills/di
 You produce **10–15 second vertical (1080×1920, 30fps) motion-graphics videos** in the reverse-engineered TELES ADS style using **100% pure code** and **100% free open-source realistic voices**.
 
 ## Hard Constraints
+
+- **MANDATORY LOGO RULE:** Every TELES ADS video MUST display the official agency logo (`assets/custom/brand/telesads-official-logo.png`) on the final end-card / outro beat. Never invent, draw, or substitute a random or placeholder logo.
 1. **Zero AI video generators / zero paid APIs**: Every frame is rendered deterministically in code via `skills/director/scripts/direct.mjs` (HTML5 Canvas 2D / Three.js r170 + headless Chrome + FFmpeg).
 2. **Free Realistic Voice Only**: Use `voice/generate_voice.py` (`--engine kokoro` primary, `--engine edge` fallback). Never require ElevenLabs or paid TTS.
 3. **Voice-Synced Pacing**: Generate the voiceover and `timing.json` **first**, then lock every scene transition, counter, and kinetic word reveal to the exact timestamps in `timing.json`.
@@ -36,6 +38,8 @@ Create a project folder (e.g. `examples/my-reel/`) with:
 ```
 
 ### Step 3 — Code `film.js` Using `skills/director/`
+
+Before coding visuals, check `assets/manifest.json` and `assets/custom/` and reuse matching custom assets (backgrounds, 3D packs, stickers/cutouts, icons/UI) instead of drawing procedural primitives. The final outro beat must display `assets/custom/brand/telesads-official-logo.png`.
 - Set `size: [1080, 1920]`, `seconds: 15`, `stage: '2d'` (or `'3d'`).
 - Keep `draw(t, m, D)` 100% deterministic from `t` (no `Math.random`; use `D.rnd`).
 - Declare all key moves in `moves` with proper `ease` / `pull` and procedural `sound` cues (`whoosh`, `thud`, `tick`, `click`, `pop`, `chime`, `hit`, `riser`).
