@@ -14,6 +14,10 @@ telesstyle/
 ├── AGENTS.md / CLAUDE.md              # Turnkey instructions for AI coding agents
 ├── STYLE_BIBLE.md                     # Reverse-engineered TELES ADS visual, motion, UI & audio system
 ├── RESEARCH_REPOS.md                  # User reference repos + best OSS voice & motion repos
+├── assets/
+│   ├── README.md                      # Asset library index
+│   ├── reference-videos/              # All 5 original TELES style reference MP4s
+│   └── custom/                        # Custom brand, 3D prop, icon & UI assets
 ├── analysis/
 │   └── scene-by-scene-prompts.md      # Shot-by-shot breakdown & prompts for all 5 reference videos
 ├── skills/
@@ -64,3 +68,11 @@ Output: `examples/teles-ads-15s/out/teles-ads-15s.mp4` (1080×1920, 30fps, H.264
 3. **6.0–10.5s — SaaS Bento UI**: Interactive Telegram Ad Campaign card + animated cursor click -> green `LIVE` sparkle badge -> stacked KPI cards with slot-machine rolling metrics (`3.8x ROAS`, `$0.02 CPC`).
 4. **10.5–13.0s — High-Contrast Red/Black Climax**: Hard cut to `#0B0B0D` 3D grid, word-by-word kinetic illumination: `Zero Wasted Spend. Pure STRATEGY.` (glowing `#EF4444`).
 5. **13.0–15.0s — Clean Brand Outro**: Crisp lockup `TELES ADS` + `telesads.com` + `@TelesAdsx`.
+
+---
+
+## Assets
+
+All visual references and reusable media live in [`assets/`](assets/README.md):
+- **`assets/reference-videos/`** — All 5 original TELES ADS style reference videos (`01`–`05`) mapped to [`analysis/scene-by-scene-prompts.md`](analysis/scene-by-scene-prompts.md).
+- **`assets/custom/`** — Brand logos, transparent 3D cutouts, icons, and custom assets for code-driven video compositions.
