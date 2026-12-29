@@ -1,0 +1,40 @@
+name: Render Two Lights
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['examples/two-lights-15s/film.js']
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install the encoder and caption typeface
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Check, render and verify
+        run: bash examples/two-lights-15s/build.sh chrome
+      - name: Save picture checks
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: director-checks
+          path: |
+            examples/two-lights-15s/check/*.jpg
+            examples/two-lights-15s/check/light.json
+          retention-days: 4
+      - name: Save the film
+        uses: actions/upload-artifact@v4
+        with:
+          name: two-lights-film
+          path: examples/two-lights-15s/out/two-lights-15s.mp4
+          retention-days: 7
