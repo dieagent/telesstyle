@@ -22,7 +22,13 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg fonts-dejavu-core
       - name: Check, render and verify
-        run: bash examples/two-lights-15s/build.sh chrome
+        run: |
+          node skills/director/scripts/direct.mjs check examples/two-lights-15s/film.js
+          test -s examples/two-lights-15s/check/sheet.jpg
+          cd examples/two-lights-15s
+          npm install --no-audit --no-fund --no-save --package-lock=false @napi-rs/canvas@0.1.100
+          node preview.cjs
+          bash build.sh cpu
       - name: Save picture checks
         if: always()
         uses: actions/upload-artifact@v4

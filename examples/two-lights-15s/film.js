@@ -189,7 +189,7 @@ function faceBase(){
     line('M75 168C102 212 125 238 84 262Q47 245 20 280','#361624',9);
     oval(65,251,22,8,'#281322',null,0,-.19);
     path('M-14 376Q38 353 74 373L158 409Q68 428 13 415L0 418Z','#722436','#321029',5)
-    path('M0 415Q85 410 156 407Q119 478 0 469Z','#a04443','#3e1b29',4);
+    path('M-2 415Q85 410 156 407Q119 478 -2 469Z','#a04443','#3e1b29',4);
     line('M7 430Q47 438 106 420','#eea48a80',9);
     for(let i=0;i<2100;i++){
       let x=56+R(i*4+10)*389,y=R(4*i+11)*970-534;
@@ -204,6 +204,9 @@ function faceBase(){
       linear(355,-313,666,-230,'#ab4434','#63253b','#421c38','#211831'),'#21132c',8);
     mask(veil,()=>{for(let j=0;j<12;j++)line('M-83 -857Q438 -752 '+(486+13*j)+' -458Q'+(575+14*j)+' -166 '+(459+14*j)+' 212Q'+(366+j*13)+' 571 '+(235+13*j)+' 976',j===1||j===3?'#db9051':'#c652455c',j%2?7:4)})
   });
+  path('M-33 368Q-15 370 0 377Q15 370 33 368L37 409H-37Z','#722436');
+  box(-14,419,28,47,'#a04443');
+  path('M-143 406Q-63 394 0 402Q63 394 143 406Q1 433 -143 406','#36152a');
   line('M-10 15Q-21 147 -34 204','#ffce967f',13);
   oval(-16,204,26,13,'#ffc38b96');
   oval(0,-290,33,37,'#932125','#2b1421',5);oval(-9,-305,13,8,'#fa7e49ad');
@@ -213,10 +216,10 @@ function faceBase(){
     oval(0,29,27,36,'#662339','#ffe3a6',5);oval(-5,11,9,7,'#ff9563')
   })
   box(-770,-990,1540,2150,linear(-420,-90,510,-220,'#26192c22','#260e1c00','#041632a3'));
-  box(-770,-990,1540,2150,linear(0,-522,0,604,'#08122b8c','#24112c00','#1017348a'));
+  box(-770,-990,1540,2150,linear(0,-522,0,760,'#08122b8c','#24112c00','#1017348a'));
 }
 function woman(t,m,D){
-  at(540,949+14*sin(2*t),1,1,()=>{
+  at(540,818+14*sin(2*t),1,1,()=>{
     g.drawImage(D.witness,-760,-1050)
     for(let k of [-1,1])at(0,0,k,1,()=>{
       at(211,-44,1,1,()=>{
@@ -332,7 +335,7 @@ function words(t,copy){
   for(let item of copy)if(t>=item.at && t<item.until){
     let a=item.caption.trim().split('/').map(s=>s.trim());
     g.save();g.textBaseline='middle';g.textAlign='left';g.lineJoin='round';
-    let y=t>12.99?1512:(t>=7.5&&t<10.2?1510:1334);
+    let y=t>12.99?1512:(t>=7.5&&t<10.2?1555:1334);
     if(t>=5.4&&t<7.5)y=362;
     for(let j=0;j<a.length;j++){
       let bits=a[j].split(/(\*[^*]+\*|![^!]+!)/).filter(Boolean).map(s=>[s.replace(/[*!]/g,''),s[0]==='*'?'#ffd242':s[0]==='!'?'#ff6852':'#fff9f0']);
@@ -414,10 +417,10 @@ film({
   ],
   focus:[{t:0,on:'fire'},{t:2.2,on:'home',over:.04},{t:5.4,on:'fire',over:.04},{t:6.46,on:'coal',over:.06},{t:7.5,on:'eyes',over:.03},{t:10.2,on:'cat',over:.03}],
   sound:{cues:[
-    {t:.47,s:'crackle',len:1.53,db:-5,for:'burning cotton'},
+    {t:.47,s:'crackle',len:1.53,db:-10,for:'burning cotton'},
     {t:2.2,s:'air',pitch:.74,len:2.94,db:-3,for:'wind outside'},
     {t:4.14,s:'flutter',db:-9,for:'pine needles'},
-    {t:5.4,s:'crackle',db:-7,for:'last flame'},
+    {t:5.4,s:'crackle',db:-13,for:'last flame'},
     {t:6.43,s:'thud',pitch:.7,db:-3,for:'lamp out'},
     {t:7.55,s:'air',pitch:.89,db:-5,for:'witness breath'},
     {t:10.2,s:'whoosh',pitch:.68,db:-7,for:'dark cut'},
@@ -435,7 +438,7 @@ film({
     D.texture=plate(W,H,paper);
     D.fore=plate(1520,2040,()=>{pine(48,1866,1521,'#060d20',56);pine(1084,1920,1198,'#071327',37)},220)
     D.mark('fire',[540,785,380,410]);D.mark('coal',[542,913,355,274]);D.mark('home',[540,1133,467,394]);
-    D.mark('eyes',[540,890,614,346]);D.mark('cat',[540,968,625,494]);
+    D.mark('eyes',[540,762,614,346]);D.mark('cat',[540,968,625,494]);
   },
   draw(t,m,D){
     g=D.g;setup();const layer=(z,fn)=>D.layer(z,fn);

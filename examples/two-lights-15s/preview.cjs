@@ -1,7 +1,7 @@
 // Optional CPU preview for machines without Chrome. Uses Director's real timing and sound.
 // npm install --no-save --package-lock=false @napi-rs/canvas@0.1.100
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const {createCanvas,Path2D}=require('@napi-rs/canvas');
+const {createCanvas,Path2D,loadImage}=require('@napi-rs/canvas');
 process.chdir(__dirname);
 let spec;
 Object.assign(globalThis,{document:{createElement:()=>createCanvas(1,1)},Path2D,film:f=>{spec=f}});
@@ -26,6 +26,10 @@ if(process.argv[2]==='video'){
 }else{
   let times=(process.argv[2]||'0.7,3.9,5.9,6.9,7.55,9.7,10.9,12.45,13.6,14.37').split(',').map(Number);
   const grid=createCanvas(1350,480*Math.ceil(times.length/5)),q=grid.getContext('2d');
-  times.forEach((v,i)=>{frame(v);fs.writeFileSync('check/'+v+'.jpg',c.toBuffer('image/jpeg',94));q.drawImage(c,i%5*270,Math.floor(i/5)*480,270,480);q.getImageData(0,0,1,1);q.getImageData(0,0,1,1)});
-  fs.writeFileSync('check/cpu.jpg',grid.toBuffer('image/jpeg',93));
+  (async()=>{for(const [i,v] of times.entries()){
+    frame(v); const still=c.toBuffer('image/jpeg',94);
+    fs.writeFileSync('check/'+v+'.jpg',still);
+    q.drawImage(await loadImage(still),i%5*270,Math.floor(i/5)*480,270,480)
+  }
+  fs.writeFileSync('check/cpu.jpg',grid.toBuffer('image/jpeg',93));})()
 }
