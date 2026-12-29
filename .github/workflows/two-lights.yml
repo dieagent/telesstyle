@@ -1,0 +1,39 @@
+name: Two Lights Hindi voice and project backup
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/two-lights.yml']
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Back up the checked-out snapshot
+        run: git archive --format=zip --prefix=telesstyle/ HEAD -o telesstyle.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: telesstyle-source
+          path: telesstyle.zip
+          retention-days: 3
+      - name: Prepare the open Hindi voice
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'kokoro==0.9.4' 'transformers<5' 'numpy<2.3'
+      - name: Record the six Hindi lines
+        run: python examples/two-lights-15s/voice.py --speed 1.04
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-lights-hindi
+          path: examples/two-lights-15s/audio/
+          retention-days: 7
