@@ -2,11 +2,13 @@
 
 ## Start here for a 15–20 second Hindi motion comic
 
-**[Give your agent this handoff](AGENT_HANDOFF.md)** · [Watch the 15-second pilot](examples/two-lights-15s/out/two-lights-15s.mp4) · [Browse the 110 shot and action prompts](analysis/ink/SHOT_PROMPTS.md) · [Download 7,498 frame prompts](analysis/ink/frame-prompts.jsonl.gz)
+**[Character references and code](analysis/ink/visuals/README.md)** · **[Give your agent this handoff](AGENT_HANDOFF.md)** · [Watch the 15-second pilot](examples/two-lights-ink/out/two-lights-ink.mp4) · [Browse the 110 shot and action prompts](analysis/ink/SHOT_PROMPTS.md) · [Download 7,498 frame prompts](analysis/ink/frame-prompts.jsonl.gz)
 
-Two Lights uses the bundled Director engine, code-drawn scenery and characters, Hindi Kokoro narration, Roman Hindi captions and procedural sound. The checked-in MP4 plays immediately. A fresh render works on CPU. For the restore launcher and manual GitHub runs, see the [handoff](AGENT_HANDOFF.md).
+The redrawn **Two Lights** is the default for illustrated stories. It uses the bundled Director engine, code-drawn scenery and characters, Hindi Kokoro narration, Roman Hindi captions and procedural sound. The checked-in MP4 plays immediately. A fresh render works on CPU. For the restore launcher and manual GitHub runs, see the [handoff](AGENT_HANDOFF.md).
 
-![Eight frames from Two Lights, from the lamp to the final blink](examples/two-lights-15s/storyboard.jpg)
+![Eight frames from Two Lights, from the lamp to the final blink](examples/two-lights-ink/storyboard.jpg)
+
+[Compare the reference frames, first pass and redraw](analysis/ink/visuals/character-comparison.png) · [Open the character animation code](examples/two-lights-ink/film.js) · [See the original version](examples/two-lights-15s/)
 
 ## TELES ADS campaigns and client case studies
 

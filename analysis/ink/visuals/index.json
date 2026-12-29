@@ -1,0 +1,93 @@
+[
+  {
+    "file": "references/0885-woman.jpg",
+    "source": "1000090885.mp4",
+    "frame": 759,
+    "fps": 24,
+    "seconds": 31.625
+  },
+  {
+    "file": "references/0886-witness.jpg",
+    "source": "1000090886.mp4",
+    "frame": 408,
+    "fps": 24,
+    "seconds": 17.0
+  },
+  {
+    "file": "references/0886-leopard.jpg",
+    "source": "1000090886.mp4",
+    "frame": 1893,
+    "fps": 24,
+    "seconds": 78.875
+  },
+  {
+    "file": "references/0887-rider.jpg",
+    "source": "1000090887.mp4",
+    "frame": 425,
+    "fps": 24,
+    "seconds": 17.708333
+  },
+  {
+    "file": "references/0888-visitor.jpg",
+    "source": "1000090888.mp4",
+    "frame": 142,
+    "fps": 24,
+    "seconds": 5.916667
+  },
+  {
+    "file": "redrawn/01-flame.jpg",
+    "source": "two-lights-ink.mp4",
+    "frame": 27,
+    "fps": 30,
+    "seconds": 0.9
+  },
+  {
+    "file": "redrawn/02-village.jpg",
+    "source": "two-lights-ink.mp4",
+    "frame": 111,
+    "fps": 30,
+    "seconds": 3.7
+  },
+  {
+    "file": "redrawn/03-wick.jpg",
+    "source": "two-lights-ink.mp4",
+    "frame": 210,
+    "fps": 30,
+    "seconds": 7.0
+  },
+  {
+    "file": "redrawn/04-glance.jpg",
+    "source": "two-lights-ink.mp4",
+    "frame": 229,
+    "fps": 30,
+    "seconds": 7.633333
+  },
+  {
+    "file": "redrawn/05-reflections.jpg",
+    "source": "two-lights-ink.mp4",
+    "frame": 288,
+    "fps": 30,
+    "seconds": 9.6
+  },
+  {
+    "file": "redrawn/06-eyes.jpg",
+    "source": "two-lights-ink.mp4",
+    "frame": 327,
+    "fps": 30,
+    "seconds": 10.9
+  },
+  {
+    "file": "redrawn/07-leopard.jpg",
+    "source": "two-lights-ink.mp4",
+    "frame": 414,
+    "fps": 30,
+    "seconds": 13.8
+  },
+  {
+    "file": "redrawn/08-blink.jpg",
+    "source": "two-lights-ink.mp4",
+    "frame": 432,
+    "fps": 30,
+    "seconds": 14.4
+  }
+]

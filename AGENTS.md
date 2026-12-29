@@ -2,7 +2,7 @@
 
 ## Choose the project first
 
-**Illustrated story, Hindi mystery or the four new references (0885–0888)** — start with [AGENT_HANDOFF.md](AGENT_HANDOFF.md), then [Director](skills/director/SKILL.md) and the [shot prompts](analysis/ink/SHOT_PROMPTS.md). Use the Two Lights code, Hindi voice and CPU production path. Default to an original 15-second short with a visual reveal. For an unbranded story, end on the story. Use the following campaign rules only for TELES ADS work.
+**Illustrated story, Hindi mystery or the four new references (0885–0888)** — start with [AGENT_HANDOFF.md](AGENT_HANDOFF.md), then [Director](skills/director/SKILL.md) and the [shot prompts](analysis/ink/SHOT_PROMPTS.md). Use the [redrawn character gallery](analysis/ink/visuals/README.md), [Two Lights ink source](examples/two-lights-ink/film.js), Hindi voice and CPU production path. The first cut is archived for comparison. Use the right column of the comparison sheet for new work. Default to an original 15-second short with a visual reveal. For an unbranded story, end on the story. Use the following campaign rules only for TELES ADS work.
 
 ## TELES ADS promos and client case studies
 

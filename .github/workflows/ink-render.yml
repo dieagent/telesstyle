@@ -1,4 +1,4 @@
-name: Render Two Lights
+name: Render Two Lights · Ink
 on:
   workflow_dispatch:
 permissions:
@@ -20,11 +20,11 @@ jobs:
           sudo apt-get install -y ffmpeg fonts-dejavu-core
       - name: Check, render and verify
         run: |
-          node skills/director/scripts/direct.mjs check examples/two-lights-15s/film.js
-          test -s examples/two-lights-15s/check/sheet.jpg
-          cd examples/two-lights-15s
+          node skills/director/scripts/direct.mjs check examples/two-lights-ink/film.js
+          test -s examples/two-lights-ink/check/sheet.jpg
+          cd examples/two-lights-ink
           npm install --no-audit --no-fund --no-save --package-lock=false @napi-rs/canvas@0.1.100
-          node preview.cjs
+          node preview.cjs 0.9,3.7,7,7.63,9.6,10.9,12.3,13.8,14.4,14.93
           bash build.sh cpu
       - name: Save picture checks
         if: always()
@@ -32,12 +32,12 @@ jobs:
         with:
           name: director-checks
           path: |
-            examples/two-lights-15s/check/*.jpg
-            examples/two-lights-15s/check/light.json
+            examples/two-lights-ink/check/*.jpg
+            examples/two-lights-ink/check/light.json
           retention-days: 4
       - name: Save the film
         uses: actions/upload-artifact@v4
         with:
           name: two-lights-film
-          path: examples/two-lights-15s/out/two-lights-15s.mp4
+          path: examples/two-lights-ink/out/two-lights-ink.mp4
           retention-days: 7

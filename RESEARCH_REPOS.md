@@ -4,7 +4,7 @@ All video rendering in `telesstyle` is **100% pure code** (HTML5 Canvas / Three.
 
 ## Illustrated short decisions
 
-We used [Director](skills/director/SKILL.md) for the camera timeline, the browser picture check and the sound mix. [Canvas for Node](https://github.com/Brooooooklyn/canvas) runs the same drawing functions on CPU. The [tested short](examples/two-lights-15s/) includes its own drawing code and scene directions. No third-party template library is required.
+We used [Director](skills/director/SKILL.md) for the camera timeline, the browser picture check and the sound mix. [Canvas for Node](https://github.com/Brooooooklyn/canvas) runs the same drawing functions on CPU. The [tested short](examples/two-lights-ink/) includes its own drawing code and scene directions. No third-party template library is required.
 
 | Need | Decision |
 |---|---|

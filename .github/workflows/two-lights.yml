@@ -1,4 +1,4 @@
-name: Two Lights Hindi voice and project backup
+name: Two Lights · Ink Hindi voice and project backup
 on:
   workflow_dispatch:
 permissions:
@@ -28,9 +28,9 @@ jobs:
           python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
           python -m pip install 'kokoro==0.9.4' 'transformers<5' 'numpy<2.3'
       - name: Record the six Hindi lines
-        run: python examples/two-lights-15s/voice.py --speed 1.04
+        run: python examples/two-lights-ink/voice.py --speed 1.04
       - uses: actions/upload-artifact@v4
         with:
           name: two-lights-hindi
-          path: examples/two-lights-15s/audio/
+          path: examples/two-lights-ink/audio/
           retention-days: 7

@@ -1,12 +1,14 @@
 # Make the next illustrated mystery
 
-[Play Two Lights](examples/two-lights-15s/out/two-lights-15s.mp4) · [Read the shot guide](analysis/ink/SHOT_PROMPTS.md) · [Open the film code](examples/two-lights-15s/film.js) · [See the research](RESEARCH_REPOS.md)
+[Play Two Lights](examples/two-lights-ink/out/two-lights-ink.mp4) · [Read the shot guide](analysis/ink/SHOT_PROMPTS.md) · [Open the film code](examples/two-lights-ink/film.js) · [See the research](RESEARCH_REPOS.md)
 
-![Two Lights, eight frames in reading order](examples/two-lights-15s/storyboard.jpg)
+**Use the redrawn version for new stories.** Start with the [character reference gallery and source links](analysis/ink/visuals/README.md). The right column below shows the target treatment. The [first pass](examples/two-lights-15s/) is retained for comparison.
+
+![Reference, original pilot and redrawn pilot](analysis/ink/visuals/character-comparison.png)
 
 ## Copy this brief to your coding agent
 
-> Read AGENT_HANDOFF.md, skills/director/SKILL.md, analysis/ink/SHOT_PROMPTS.md and examples/two-lights-15s/DIRECTION.md. Make a new, original 15-second Hindi motion comic in a separate examples folder. If I supply a topic, use it. Otherwise tell a mystery about a railway platform where a shadow arrives before its owner. Lead with the clue in frame one. Give it an ordinary explanation, let a witness see something impossible and change the meaning of the clue in the last two seconds. Leave the final image alive long enough to understand.
+> Read AGENT_HANDOFF.md, skills/director/SKILL.md, analysis/ink/SHOT_PROMPTS.md, analysis/ink/visuals/README.md and examples/two-lights-ink/DIRECTION.md. Use the ink portrait and leopard in examples/two-lights-ink/film.js as your baseline. Keep the eyes proportionate, the contours varied and the fine texture attached to the subject. Make a new, original 15-second Hindi motion comic in a separate examples folder. If I supply a topic, use it. Otherwise tell a mystery about a railway platform where a shadow arrives before its owner. Lead with the clue in frame one. Give it an ordinary explanation, let a witness see something impossible and change the meaning of the clue in the last two seconds. Leave the final image alive long enough to understand.
 >
 > Use only code for the images and animation. Draw characters, expressions, props, scenery, textures and lights yourself in Canvas with the bundled Director engine. Animate the action inside each composition. Use depth parallax and deliberate cuts. No image or video generation service, stock footage, copied source frames or still-image slideshow. Write new lines, synthesize them with free local Kokoro Hindi and time the animation to the actual takes. Add restrained procedural foley and readable Roman Hindi captions. Keep this a story unless I request an ad.
 >
@@ -21,7 +23,7 @@
 | [0887 · ring](analysis/ink/SHOT_PROMPTS.md#1000090887mp4--the-ring-and-the-false-funeral) | The hand, ring and reaction | Keep the hand on the same side of frame through a cut. Use a tiny object to motivate the move into close-up. |
 | [0888 · visitor](analysis/ink/SHOT_PROMPTS.md#1000090888mp4--the-night-visitor) | Doorway and sight lines | Stage the threshold, hold on the listener, then reveal what is just outside the frame. |
 
-The [110 entries](analysis/ink/SHOT_PROMPTS.md) cover camera angles and movement, subject action, expression, composition, setting, light, sound and transitions. They include changes within continuous shots. Camera and staging are reconstruction directions. The public project includes analysis of the four private uploads. You can use every prompt without downloading the original footage.
+The [110 entries](analysis/ink/SHOT_PROMPTS.md) cover camera angles and movement, subject action, expression, composition, setting, light, sound and transitions. They include changes within continuous shots. Camera and staging are reconstruction directions. The repository includes five selected reference stills and the analysis of all four uploads. You can use every prompt without downloading the original footage.
 
 ### Look up any of the 7,498 frames
 
@@ -49,7 +51,7 @@ An agent can also decompress [the full prompt set](analysis/ink/frame-prompts.js
 | 10.2–13 s | Match the earlier shape into a second composition. Reveal the contour before the whole answer. | Withdraw the ambience for a moment. Leave the question open. |
 | 13–15 s | Let the answer move once, then hold. Keep its silhouette and eyes clear. | Give the shortest line to the reversal. Finish the sound tail inside the cut. |
 
-In the pilot the eye follows the same amber shape from a clay lamp to a window, to reflections in a woman's eyes, to two pupils in the brush. [DIRECTION.md](examples/two-lights-15s/DIRECTION.md) has the specific camera and lighting plan. Build an equivalent visual connection with a different prop.
+In the pilot the eye follows the same amber shape from a clay lamp to a window, to reflections in a woman's eyes, to two pupils in the brush. [DIRECTION.md](examples/two-lights-ink/DIRECTION.md) has the specific camera and lighting plan. Build an equivalent visual connection with a different prop.
 
 **Drawing.** Plan the foreground, subject, atmosphere and far landscape as separate planes. Draw the eyelids, pupils, highlights and brows independently. Shade with ink edges, broken hatching and seeded paper grain. Keep each practical light linked to the glow on the skin, ground and adjacent props. A camera move should reveal something.
 
@@ -61,7 +63,7 @@ In the pilot the eye follows the same amber shape from a clay lamp to a window, 
 
 ### GitHub
 
-Open [Render Two Lights](https://github.com/dieagent/telesstyle/actions/workflows/ink-render.yml) and select **Run workflow** on main. Download **two-lights-film** and **director-checks** from the completed run. The first step checks the composition in the browser. The production pass renders the same drawing functions on CPU with Director's motion and sound. It works without a discrete GPU. [Successful render](https://github.com/dieagent/telesstyle/actions/runs/52623108651).
+Open [Render Two Lights](https://github.com/dieagent/telesstyle/actions/workflows/ink-render.yml) and select **Run workflow** on main. Download **two-lights-film** and **director-checks** from the completed run. The first step checks the composition in the browser. The production pass renders the same drawing functions on CPU with Director's motion and sound. It works without a discrete GPU.
 
 For a new recording, [run the Hindi voice workflow](https://github.com/dieagent/telesstyle/actions/workflows/two-lights.yml) and download **two-lights-hindi**. Replace the audio files in the example and commit them with the edited script before running the picture job. The two workflows are manual, have read-only repository permissions and upload artifacts. They never update main, send a social post or require a paid voice API. On your own fork, use its Actions tab.
 
@@ -70,14 +72,16 @@ For a new recording, [run the Hindi voice workflow](https://github.com/dieagent/
 Use Node 22 with npm, Python 3.11, FFmpeg and ffprobe with libx264, and DejaVu Sans Bold. On Ubuntu, the system packages are `ffmpeg fonts-dejavu-core`. The voice WAV is bundled. Re-render it only after changing the script or voice.
 
 ```sh
-cd examples/two-lights-15s
+cd examples/two-lights-ink
 npm install --no-audit --no-fund --no-save --package-lock=false @napi-rs/canvas@0.1.100
 node preview.cjs
 bash build.sh cpu
 python3 verify.py
 ```
 
-Open `check/cpu.jpg` for stills and `out/two-lights-15s.mp4` for the finished short. The build also verifies the MP4. For the optional browser picture check, run `node skills/director/scripts/direct.mjs check examples/two-lights-15s/film.js` from the repo root on a machine with Chrome. Use the CPU path for the production encode. Full-size WebGL stills can fail on a headless machine.
+The repository includes a 1080p web preview. A normal build writes the full-bitrate master. To generate the smaller copy from an existing picture render, use `TELES_ENCODE=web bash build.sh mix`.
+
+Open `check/cpu.jpg` for stills and `out/two-lights-ink.mp4` for the finished short. The build also verifies the MP4. For the optional browser picture check, run `node skills/director/scripts/direct.mjs check examples/two-lights-ink/film.js` from the repo root on a machine with Chrome. Use the CPU path for the production encode. Full-size WebGL stills can fail on a headless machine.
 
 ### Regenerate the voice
 
@@ -93,7 +97,7 @@ python captions.py
 bash build.sh cpu
 ```
 
-The [six dialogue cues](examples/two-lights-15s/script.json) contain the speech, caption, start and deadline. In a caption use `/` for a line break, `*word*` for gold and `!word!` for red. [voice.py](examples/two-lights-15s/voice.py) writes a 24 kHz mono stem and actual end times. [captions.py](examples/two-lights-15s/captions.py) updates the inline captions and [plain SRT](examples/two-lights-15s/subtitles.srt). The final MP4 already has captions burned in. Do not overlay the SRT a second time.
+The [six dialogue cues](examples/two-lights-ink/script.json) contain the speech, caption, start and deadline. In a caption use `/` for a line break, `*word*` for gold and `!word!` for red. [voice.py](examples/two-lights-ink/voice.py) writes a 24 kHz mono stem and actual end times. [captions.py](examples/two-lights-ink/captions.py) updates the inline captions and [plain SRT](examples/two-lights-ink/subtitles.srt). The final MP4 already has captions burned in. Do not overlay the SRT a second time.
 
 ### Fork a new episode
 
@@ -105,7 +109,7 @@ Copy the tracked example into a sibling directory before editing. Keep shared Di
 
 ## Restore a downloaded backup
 
-Unzip the snapshot first. Use Git 2.28 or newer and Python 3.9 or newer. Sign in to your Git host with its normal credential manager or SSH. Create an **empty** repository without an initial README, license or branch. On Windows open `PUSH.cmd`. On macOS open `PUSH.command`. Paste the empty remote URL when prompted. The terminal alternative from the extracted folder is:
+Unzip the snapshot first. Use Git 2.28 or newer and Python 3.9 or newer. Sign in to your Git host with its normal credential manager or SSH. Create an **empty** repository without an initial README, license or branch. On Windows open `PUSH.cmd`. On macOS open `PUSH.command`. Paste the empty remote URL when prompted. You can also run the following command from the extracted folder.
 
 ```sh
 python3 PUSH.py

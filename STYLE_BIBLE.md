@@ -1,5 +1,7 @@
 # TELES ADS Style Bible (`telesstyle`)
 
+For illustrated Hindi mysteries, use the separate [ink character and lighting guide](analysis/ink/visuals/README.md) and [redrawn code](examples/two-lights-ink/film.js). The campaign directions below apply to agency reels.
+
 Reverse-engineered from 5 benchmark vertical (9:16) motion-graphics reels. Every visual, camera, typography, UI, and audio rule below is designed to be executed **100% in code** (HTML5 Canvas 2D / Three.js r170 via `skills/director/`) paired with **free local realistic TTS** (`kokoro-onnx`) and **48 kHz procedural SFX** (`skills/director/lib/sound.js`).
 
 ---
