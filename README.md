@@ -1,5 +1,15 @@
 # telesstyle
 
+## Start here for a 15–20 second Hindi motion comic
+
+**[Give your agent this handoff](AGENT_HANDOFF.md)** · [Watch the 15-second pilot](examples/two-lights-15s/out/two-lights-15s.mp4) · [Browse the 110 shot and action prompts](analysis/ink/SHOT_PROMPTS.md) · [Download 7,498 frame prompts](analysis/ink/frame-prompts.jsonl.gz)
+
+Two Lights uses the bundled Director engine, code-drawn scenery and characters, Hindi Kokoro narration, Roman Hindi captions and procedural sound. The checked-in MP4 plays immediately. A fresh render works on CPU. For the restore launcher and manual GitHub runs, see the [handoff](AGENT_HANDOFF.md).
+
+![Eight frames from Two Lights, from the lamp to the final blink](examples/two-lights-15s/storyboard.jpg)
+
+## TELES ADS campaigns and client case studies
+
 **Pure-code vertical motion-graphics & free realistic voiceover system for [TELES ADS](https://telesads.com) (`@TelesAdsx`).**
 
 Clone this repository and hand it directly to any coding agent (Claude Code, Cursor, Codex, Grok Bot) to generate **~30-second six-act client case studies (the default for case studies) and 10–15 second 1080×1920 (30fps) high-retention agency promos** using **100% code**, **100% free local realistic voice (Kokoro-82M ONNX / Edge-TTS)**, and **48 kHz procedural SFX** — zero paid AI video or voice APIs required.

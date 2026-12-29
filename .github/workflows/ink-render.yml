@@ -1,9 +1,6 @@
 name: Render Two Lights
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['examples/two-lights-15s/film.js']
 permissions:
   contents: read
 jobs:

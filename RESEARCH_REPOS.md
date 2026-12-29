@@ -2,6 +2,19 @@
 
 All video rendering in `telesstyle` is **100% pure code** (HTML5 Canvas / Three.js + headless Chrome + FFmpeg) with **100% free realistic open-source voiceovers** and **procedural 48 kHz SFX**.
 
+## Illustrated short decisions
+
+We used [Director](skills/director/SKILL.md) for the camera timeline, the browser picture check and the sound mix. [Canvas for Node](https://github.com/Brooooooklyn/canvas) runs the same drawing functions on CPU. The [tested short](examples/two-lights-15s/) includes its own drawing code and scene directions. No third-party template library is required.
+
+| Need | Decision |
+|---|---|
+| Natural Hindi on a CPU | [Kokoro](https://github.com/hexgrad/kokoro) with the [Hindi voice catalogue](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md). We rendered the pilot with hm_omega at 1.04. The script also accepts hm_psi, hf_alpha and hf_beta. Audition with real lines before changing speakers. |
+| Other voices to audition | [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox) for expressive delivery on a more capable machine, or [Piper](https://github.com/OHF-Voice/piper1-gpl) with a Hindi voice for smaller systems. Evaluate pronunciation and the individual model terms. Neither is needed to rebuild the sample. |
+| Style organization and motion | Lemo Opuscar and Claude Animation Skills informed the per-film folder and explicit timing cues. Explainer Video informed the script-to-speech-to-picture order. Consider [Motion Canvas](https://github.com/motion-canvas/motion-canvas) for longer TypeScript timelines or [Manim](https://github.com/ManimCommunity/manim) for geometric diagrams. |
+| Distribution | [Postiz](https://docs.postiz.com/public-api) is optional and separate. No publish call or credential is part of either film workflow. |
+
+The reference catalogue below also covers older campaign options. A listing is not a test result. Check the chosen model, its weights and its voice card before distribution. Edge TTS requires a network service. The illustrated example uses local Kokoro for synthesis.
+
 ## 1. User-Provided Reference Repositories
 
 | Repository | Status | License / Type | What `telesstyle` Adopts |
@@ -9,7 +22,7 @@ All video rendering in `telesstyle` is **100% pure code** (HTML5 Canvas / Three.
 | **Uploaded `director` Skill** (integrated in `skills/director/`) | Integrated in full | Zero-dependency Node + Chrome + FFmpeg | Core pure-code rendering engine: `motion.js`, `stage.js`, `sound.js` (48 kHz procedural WAV SFX), `direct.mjs` (`check`, `stills`, `pack`, `all`) |
 | [`lemomo-ai/lemo-opuscar`](https://github.com/lemomo-ai/lemo-opuscar) | Public, inspected | Open-source agent film styles (99 styles) | Modular per-style folder layout (`style.json`, `timeline.json`, `voices/words.json`, `mux.sh`) |
 | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) ([Public API](https://docs.postiz.com/public-api)) | Public, docs inspected | AGPL-3.0 / Cloud + Self-hosted | Automated social publishing via `skills/postiz-publisher/SKILL.md` and `scripts/postiz_publish.mjs` |
-| [`arclab-studio/series-skill`](https://github.com/arclab-studio/series-skill) | Private / commercial ([setup docs](https://arclabstudios.com/start.html)) | Commercial Claude skill | Validated zero-GPU local architecture: local ~350 MB neural TTS + procedural SFX + pure-code rendering |
+| [arclab-studio/series-skill](https://github.com/arclab-studio/series-skill) | HTTP 404 at the supplied address | Unverified | No code or assumptions from this source are required. |
 | [`artemnovitckii/claude-animation-skills`](https://github.com/artemnovitckii/claude-animation-skills) | Public, inspected | Open-source (16 vertical code styles) | `kokoro-onnx` + `espeakng_loader` short-path fix, near-gapless VO pacing, and word-timing JSON sync |
 | [`doorlessai/explainer-video`](https://github.com/doorlessai/explainer-video) | Public, inspected | Open-source pure-code explainer skill | 4-phase explainer workflow (script -> VO -> scenes -> mux), typography hierarchy, and QA checklist |
 
