@@ -1,0 +1,55 @@
+{
+  "model": "hexgrad/Kokoro-82M",
+  "voice": "hm_omega",
+  "speed": 1.04,
+  "lines": [
+    {
+      "at": 0.12,
+      "until": 2.08,
+      "text": "रात के दो बजे।",
+      "caption": "Raat ke *do* baje.",
+      "end": 1.4618,
+      "tempo": 1.0
+    },
+    {
+      "at": 2.22,
+      "until": 5.36,
+      "text": "पूरे गाँव में सिर्फ़ एक दीया जल रहा था।",
+      "caption": "Poore gaon mein /sirf *ek* diya jal raha tha.",
+      "end": 5.0057,
+      "tempo": 1.0
+    },
+    {
+      "at": 5.55,
+      "until": 7.38,
+      "text": "हवा चली। वो बुझ गया।",
+      "caption": "Hawa chali. /Woh !bujh! gaya.",
+      "end": 7.2778,
+      "tempo": 1.0
+    },
+    {
+      "at": 7.74,
+      "until": 10.1,
+      "text": "फिर अँधेरे में दो और जले।",
+      "caption": "Phir andhere mein /*do aur* jale.",
+      "end": 9.7898,
+      "tempo": 1.0
+    },
+    {
+      "at": 10.45,
+      "until": 12.83,
+      "text": "पर वो दीये नहीं थे।",
+      "caption": "Par woh diye !nahin! the.",
+      "end": 11.8873,
+      "tempo": 1.0
+    },
+    {
+      "at": 13.04,
+      "until": 14.93,
+      "text": "वो आँखें थीं।",
+      "caption": "Woh *aankhein* thi.",
+      "end": 14.241,
+      "tempo": 1.0
+    }
+  ]
+}
